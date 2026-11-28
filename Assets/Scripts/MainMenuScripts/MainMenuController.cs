@@ -26,6 +26,9 @@ public class MainMenuController : MonoBehaviour
     [Header("Timing")]
     [SerializeField] float duration = 0.4f;
 
+    [Header("Audio")]
+    [SerializeField] AudioScript audioScript;
+
     private Sequence currentTween;
     private bool isSettingsOpen;
     private bool isCreditsOpen;
@@ -65,10 +68,12 @@ public class MainMenuController : MonoBehaviour
             if (isSettingsOpen)
             {
                 CloseSettingsPanel();
+                if (audioScript != null) audioScript.PlayOpenPageSFX(); 
             }
             else if (isCreditsOpen)
             {
                 CloseCreditsPanel();
+                if (audioScript != null) audioScript.PlayOpenPageSFX();
             }
         }
     }
