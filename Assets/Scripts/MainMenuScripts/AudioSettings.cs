@@ -11,13 +11,17 @@ public class AudioSettings : MonoBehaviour
 
     private void Start()
     {
-        masterVolumeSlider.value = PlayerPrefs.GetFloat("MasterVolume", 1f);
-        musicVolumeSlider.value = PlayerPrefs.GetFloat("MusicVolume", 1f);
-        sfxVolumeSlider.value = PlayerPrefs.GetFloat("SFXVolume", 1f);
+        if (PlayerPrefs.HasKey("MasterVolume"))
+        {
+            LoadVolume();
+        }
+        else
+        {
+            masterVolumeSlider.value = 1f;
+            musicVolumeSlider.value = 1f;
+            sfxVolumeSlider.value = 1f;
+        }
 
-        SetMasterVolume();
-        SetMusicVolume();
-        SetSFXVolume();
     }
 
     public void SetMasterVolume()
@@ -26,7 +30,6 @@ public class AudioSettings : MonoBehaviour
         audioMixer.SetFloat("Volume", Mathf.Log10(volume) * 20);
         PlayerPrefs.SetFloat("MasterVolume", volume);
     }
-
     public void SetMusicVolume()
     {
         float volume = musicVolumeSlider.value;
@@ -40,4 +43,11 @@ public class AudioSettings : MonoBehaviour
         audioMixer.SetFloat("SFX", Mathf.Log10(volume) * 20);
         PlayerPrefs.SetFloat("SFXVolume", volume);
     }
+
+    private void LoadVolume()
+    {
+        masterVolumeSlider.value = PlayerPrefs.GetFloat("MasterVolume", 1f);
+        SetMasterVolume();
+    }
+   
 }
