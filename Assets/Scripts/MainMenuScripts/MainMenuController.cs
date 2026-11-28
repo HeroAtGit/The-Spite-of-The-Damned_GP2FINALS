@@ -7,6 +7,7 @@ using UnityEngine.UI;
 using System.Collections;
 using System.Collections.Generic;
 using static UnityEngine.Rendering.DebugUI;
+using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
@@ -18,11 +19,15 @@ public class MainMenuController : MonoBehaviour
 
     [Header("Canvas Groups")]
     [SerializeField] CanvasGroup Overlay;
+    [SerializeField] CanvasGroup BlackScreen;
     [SerializeField] CanvasGroup SettingsGroup;
     [SerializeField] CanvasGroup CreditsGroup;
 
     [Header("Timing")]
     [SerializeField] float duration = 0.4f;
+
+    [Header("Audio")]
+    [SerializeField] AudioScript audioScript;
 
     private Sequence currentTween;
     private bool isSettingsOpen;
@@ -44,6 +49,14 @@ public class MainMenuController : MonoBehaviour
         Overlay.alpha = 0;
         Overlay.blocksRaycasts = false;
         Overlay.interactable = false;
+        
+        BlackScreen.alpha = 1;
+        BlackScreen.blocksRaycasts = false;
+        BlackScreen.interactable = false;
+
+        currentTween?.Kill();
+        currentTween = DOTween.Sequence().SetUpdate(true);
+        currentTween.Append(BlackScreen.DOFade(0f, 2f));
 
         Time.timeScale = 1f;
     }
@@ -55,12 +68,19 @@ public class MainMenuController : MonoBehaviour
             if (isSettingsOpen)
             {
                 CloseSettingsPanel();
+                if (audioScript != null) audioScript.PlayOpenPageSFX(); 
             }
             else if (isCreditsOpen)
             {
                 CloseCreditsPanel();
+                if (audioScript != null) audioScript.PlayOpenPageSFX();
             }
         }
+    }
+
+    public void StartGame() 
+    { 
+        SceneManager.LoadScene("GameScene");
     }
 
     public void OpenSettingsPanel()
