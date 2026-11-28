@@ -3,8 +3,10 @@ using DG.Tweening;
 using Sirenix.OdinInspector;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 public class PauseMenuController : MonoBehaviour
 {
+
     [Header("Responsive Positions")]
     [SerializeField] private RectTransform panel;
     [SerializeField] private RectTransform openTarget;
@@ -13,6 +15,7 @@ public class PauseMenuController : MonoBehaviour
     [Header("Canvas Groups")]
     [SerializeField] private CanvasGroup overlay;
     [SerializeField] private CanvasGroup menuGroup;
+    [SerializeField] private CanvasGroup settingsGroup;
     [SerializeField] private CanvasGroup[] buttonGroups;
 
     [Header("Animated Controls")]
@@ -24,6 +27,7 @@ public class PauseMenuController : MonoBehaviour
 
     private Sequence currentTween;
     private bool isOpen;
+    private bool settingsOpen;
 
     private void Awake()
     {
@@ -34,6 +38,9 @@ public class PauseMenuController : MonoBehaviour
         menuGroup.alpha = 0f;
         menuGroup.interactable = false;
         menuGroup.blocksRaycasts = false;
+        settingsGroup.alpha = 0f;
+        settingsGroup.blocksRaycasts = false;
+        settingsGroup.interactable = false;
         PrepareButtons();
     }
 
@@ -41,8 +48,20 @@ public class PauseMenuController : MonoBehaviour
     {
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
+            /*            if (isOpen)
+                            CloseSettings();
+                        else if (isOpen)
+                            ClosePauseMenu();
+                        else
+                            OpenPauseMenu();*/
             if (isOpen)
+            {
                 ClosePauseMenu();
+                if (settingsOpen)
+                {
+                    CloseSettings();
+                }   
+            }
             else
                 OpenPauseMenu();
         }
@@ -78,6 +97,47 @@ public class PauseMenuController : MonoBehaviour
 
         currentTween.OnKill(() => currentTween = null);
     }
+
+    public void OpenSettings()
+    {
+        settingsOpen = true;
+
+        currentTween?.Kill();
+
+        settingsGroup.alpha = 0f;
+        settingsGroup.blocksRaycasts = true;
+        settingsGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+
+        currentTween.Append(menuGroup.DOFade(0.5f, duration));
+
+        currentTween.Join(settingsGroup.DOFade(1f, duration));
+
+        currentTween.OnComplete(() => settingsGroup.interactable = true);
+
+        currentTween.OnKill(() => currentTween = null);
+    }
+
+    public void CloseSettings()
+    {
+        settingsOpen = false;
+
+        currentTween?.Kill();
+
+        settingsGroup.interactable = false;
+        settingsGroup.blocksRaycasts = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+
+        currentTween.Join(settingsGroup.DOFade(0f, duration));
+
+        currentTween.Append(menuGroup.DOFade(1f, duration));
+
+        currentTween.OnComplete(() => menuGroup.interactable = true);
+
+        currentTween.OnKill(() => currentTween = null);
+    }
     public void ClosePauseMenu()
     {
         isOpen = false;
@@ -104,14 +164,32 @@ public class PauseMenuController : MonoBehaviour
         currentTween.OnKill(() => currentTween = null);
     }
 
-    public void GoToOptions()
-    {
-    }
-        
+    /*    public void TransitionToMain()
+        {
+            DontDestroyOnLoad(gameObject);
+            isOpen = true;
 
-    public void GoToMainMenu()
+            currentTween?.Kill();
+
+            currentTween = DOTween.Sequence().SetUpdate(true);
+
+            currentTween.Join(menuGroup.DOFade(0f, duration));
+
+            GoToMainMenu("Main Menu");
+        }*/
+
+    public void GoToMainMenu(string sceneName)
     {
+        SceneManager.LoadScene(sceneName);
     }
+
+/*    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        menuGroup.DOKill();
+        menuGroup.DOFade(0f, duration)
+            .SetUpdate(true)
+            .OnComplete(() => menuGroup.blocksRaycasts = false);
+    }*/
 
     private Sequence CreateButtonIntro()
     {
