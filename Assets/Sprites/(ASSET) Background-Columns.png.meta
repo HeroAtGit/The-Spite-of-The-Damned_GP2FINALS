@@ -106,15 +106,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: (ASSET) Background-Columns_0
+      name: Background-Columns_1
       rect:
         serializedVersion: 2
-        x: 581
-        y: 289
-        width: 4838
-        height: 3086
+        x: 596
+        y: 303
+        width: 4809
+        height: 3072
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -139,11 +139,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":2,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      (ASSET) Background-Columns_0: -2667234161781767699
-      (ASSET) Background-Columns_1: 158172914347752876
       (ASSET) Background-Columns_2: -1410391308680450734
+      Background-Columns_1: -2667234161781767699
+      Background-Columns_2: -2130557526
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
