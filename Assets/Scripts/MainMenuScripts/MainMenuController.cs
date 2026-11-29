@@ -15,6 +15,7 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] RectTransform MainMenuPanel;
     [SerializeField] RectTransform SettingsPanel;
     [SerializeField] RectTransform CreditsPanel;
+    [SerializeField] RectTransform StartPanel;
     [SerializeField] RectTransform openTarget;
     [SerializeField] RectTransform[] closedTarget;
 
@@ -24,6 +25,7 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] CanvasGroup MainMenuGroup;
     [SerializeField] CanvasGroup SettingsGroup;
     [SerializeField] CanvasGroup CreditsGroup;
+    [SerializeField] CanvasGroup StartGroup;
     [SerializeField] CanvasGroup QuitGroup;
 
     [Header("Timing")]
@@ -62,6 +64,10 @@ public class MainMenuController : MonoBehaviour
         QuitGroup.blocksRaycasts = false;
         QuitGroup.interactable = false;
 
+        StartGroup.alpha = 0;
+        StartGroup.blocksRaycasts = false;
+        StartGroup.interactable = false;
+
         currentTween?.Kill();
         currentTween = DOTween.Sequence().SetUpdate(true);
         currentTween.Append(BlackScreen.DOFade(0f, 2f));
@@ -87,14 +93,52 @@ public class MainMenuController : MonoBehaviour
 
         if (isQuitOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
+
             QuitSceneClose();
+            if (audioScript != null) audioScript.PlayClickSFX();
         }
     }
 
-    public void StartGame() 
-    { 
-        SceneManager.LoadScene("GameScene");
+    public void StartGame()
+    {
+        currentTween?.Kill();
+        StartGroup.interactable = false;
+
+        StartPanel.position = openTarget.position;
+        StartPanel.localScale = Vector3.one * 1.6f;
+        StartPanel.localRotation = Quaternion.Euler(0f, 0f, -6f);
+        StartGroup.alpha = 0f;
+        Overlay.alpha = 0f;
+
+        BlackScreen.alpha = 0f;
+        BlackScreen.blocksRaycasts = true;
+
+        float slamTime = 0.50f;
+
+        currentTween = DOTween.Sequence().SetUpdate(true).SetLink(gameObject);
+        currentTween.Append(Overlay.DOFade(0.95f, slamTime));
+        currentTween.Join(StartGroup.DOFade(1f, slamTime * 0.4f));
+        currentTween.Join(StartPanel.DOScale(Vector3.one, slamTime).SetEase(Ease.InQuad));
+        currentTween.Join(StartPanel.DOLocalRotate(new Vector3(0f, 0f, 1.5f), slamTime).SetEase(Ease.InQuad));
+
+        currentTween.Append(StartPanel.DOShakePosition(0.3f, strength: 22f, vibrato: 35, randomness: 90f, snapping: false, fadeOut: true));
+        currentTween.Join(StartPanel.DOShakeRotation(0.3f, strength: new Vector3(0f, 0f, 6f), vibrato: 30));
+
+        currentTween.AppendCallback(() => StartGroup.interactable = true);
+        currentTween.AppendInterval(3f);
+        currentTween.AppendCallback(() => StartGroup.interactable = false);
+        currentTween.Append(BlackScreen.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
+        {
+            SceneManager.LoadScene("GameScene");
+        });
     }
+
+
+
+
+
 
     public void OpenSettingsPanel()
     {
@@ -213,23 +257,25 @@ public class MainMenuController : MonoBehaviour
     }
 
     public void QuitSceneClose()
-    {   
+    {
         isQuitOpen = false;
         currentTween?.Kill();
+
+        QuitGroup.blocksRaycasts = false;
+        QuitGroup.interactable = false;
+
         MainMenuGroup.interactable = true;
         currentTween = DOTween.Sequence().SetUpdate(true);
         currentTween.Append(Overlay.DOFade(0f, duration));
         currentTween.Join(QuitGroup.DOFade(0f, duration));
-        currentTween.OnComplete(() =>
-        {
-            QuitGroup.blocksRaycasts = false;
-            QuitGroup.interactable = false;
-        });
         currentTween.OnKill(() => currentTween = null);
     }
     public void QuitGame()
     {
         currentTween?.Kill();
+
+        QuitGroup.blocksRaycasts = false;
+        QuitGroup.interactable = false;
         currentTween = DOTween.Sequence().SetUpdate(true);
         currentTween.Append(BlackScreen.DOFade(1f, duration));
         currentTween.Join(QuitGroup.DOFade(0f, duration));
