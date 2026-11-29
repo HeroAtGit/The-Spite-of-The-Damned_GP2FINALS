@@ -1,0 +1,191 @@
+fileFormatVersion: 2
+guid: 5dc319386547e4142ad658d733fd78e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8501252220063374518
+    second: White_FPS Logo_0
+  - first:
+      213: -7450418916500853949
+    second: White_FPS Logo_1
+  - first:
+      213: -8607695231315085465
+    second: White_FPS Logo_2
+  - first:
+      213: -7290154861344893787
+    second: White_FPS Logo_3
+  - first:
+      213: 2471657839744953128
+    second: White_FPS Logo_4
+  - first:
+      213: 202459717374243479
+    second: White_FPS Logo_5
+  - first:
+      213: -555264617743492658
+    second: White_FPS Logo_6
+  - first:
+      213: 81582290808489194
+    second: White_FPS Logo_7
+  - first:
+      213: -7444901671261043267
+    second: White_FPS Logo_8
+  - first:
+      213: 284639472694177445
+    second: White_FPS Logo_9
+  - first:
+      213: -6383009648290156459
+    second: White_FPS Logo_10
+  - first:
+      213: -8566371898301970188
+    second: White_FPS Logo_11
+  - first:
+      213: -5654557167012493121
+    second: White_FPS Logo_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: White_FPS Logo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1563
+        height: 625
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a432f1db52c750a80800000000000000
+      internalID: -8501252220063374518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dd1b69170c078474b92aed061965c1f1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      White_FPS Logo_0: -8501252220063374518
+      White_FPS Logo_1: -7450418916500853949
+      White_FPS Logo_10: -6383009648290156459
+      White_FPS Logo_11: -8566371898301970188
+      White_FPS Logo_12: -5654557167012493121
+      White_FPS Logo_2: -8607695231315085465
+      White_FPS Logo_3: -7290154861344893787
+      White_FPS Logo_4: 2471657839744953128
+      White_FPS Logo_5: 202459717374243479
+      White_FPS Logo_6: -555264617743492658
+      White_FPS Logo_7: 81582290808489194
+      White_FPS Logo_8: -7444901671261043267
+      White_FPS Logo_9: 284639472694177445
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

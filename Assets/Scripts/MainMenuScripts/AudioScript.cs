@@ -3,22 +3,30 @@ using UnityEngine;
 public class AudioScript : MonoBehaviour
 {
     [Header("Menu SFX")]
-    [SerializeField] private AudioSource OpenPage;
-    [SerializeField] private AudioSource SpreadPage;
+    [SerializeField] private AudioSource[] audioSFX;
+    
 
     public void PlayOpenPageSFX()
     {
-        if (OpenPage != null)
+        if (audioSFX != null)
         {
-            OpenPage.Play();
+            audioSFX[0].Play();
         }
     }
 
     public void PlaySpreadPageSFX()
     {
-        if (SpreadPage != null)
+        if (audioSFX != null)
         {
-            SpreadPage.Play();
+            audioSFX[1].Play();
+        }
+    }
+
+    public void PlayClickSFX()
+    {
+        if (audioSFX != null)
+        {
+            audioSFX[2].Play();
         }
     }
 }
