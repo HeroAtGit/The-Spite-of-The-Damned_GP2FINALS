@@ -12,6 +12,7 @@ using UnityEngine.SceneManagement;
 public class MainMenuController : MonoBehaviour
 {
     [Header("Responsive Positions")]
+    [SerializeField] RectTransform MainMenuPanel;
     [SerializeField] RectTransform SettingsPanel;
     [SerializeField] RectTransform CreditsPanel;
     [SerializeField] RectTransform openTarget;
@@ -20,8 +21,10 @@ public class MainMenuController : MonoBehaviour
     [Header("Canvas Groups")]
     [SerializeField] CanvasGroup Overlay;
     [SerializeField] CanvasGroup BlackScreen;
+    [SerializeField] CanvasGroup MainMenuGroup;
     [SerializeField] CanvasGroup SettingsGroup;
     [SerializeField] CanvasGroup CreditsGroup;
+    [SerializeField] CanvasGroup QuitGroup;
 
     [Header("Timing")]
     [SerializeField] float duration = 0.4f;
@@ -32,6 +35,7 @@ public class MainMenuController : MonoBehaviour
     private Sequence currentTween;
     private bool isSettingsOpen;
     private bool isCreditsOpen;
+    private bool isQuitOpen = false;
 
     private void Awake()
     {
@@ -54,6 +58,10 @@ public class MainMenuController : MonoBehaviour
         BlackScreen.blocksRaycasts = false;
         BlackScreen.interactable = false;
 
+        QuitGroup.alpha = 0;
+        QuitGroup.blocksRaycasts = false;
+        QuitGroup.interactable = false;
+
         currentTween?.Kill();
         currentTween = DOTween.Sequence().SetUpdate(true);
         currentTween.Append(BlackScreen.DOFade(0f, 2f));
@@ -75,6 +83,11 @@ public class MainMenuController : MonoBehaviour
                 CloseCreditsPanel();
                 if (audioScript != null) audioScript.PlayOpenPageSFX();
             }
+        }
+
+        if (isQuitOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            QuitSceneClose();
         }
     }
 
@@ -179,9 +192,52 @@ public class MainMenuController : MonoBehaviour
         currentTween.OnKill(() => currentTween = null);
     }
 
+    // QUIT --------------------------------------------
+    public void QuitSceneOpen()
+    {
+        isQuitOpen = true;
+        currentTween?.Kill();
+        MainMenuGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+        currentTween.Append(Overlay.DOFade(1f, duration));
+        currentTween.Join(QuitGroup.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
+        {
+            QuitGroup.blocksRaycasts = true;
+            QuitGroup.interactable = true;
+        });
+
+        currentTween.OnKill(() => currentTween = null);
+    }
+
+    public void QuitSceneClose()
+    {   
+        isQuitOpen = false;
+        currentTween?.Kill();
+        MainMenuGroup.interactable = true;
+        currentTween = DOTween.Sequence().SetUpdate(true);
+        currentTween.Append(Overlay.DOFade(0f, duration));
+        currentTween.Join(QuitGroup.DOFade(0f, duration));
+        currentTween.OnComplete(() =>
+        {
+            QuitGroup.blocksRaycasts = false;
+            QuitGroup.interactable = false;
+        });
+        currentTween.OnKill(() => currentTween = null);
+    }
     public void QuitGame()
     {
-        Application.Quit();
-        Debug.Log("Game is exiting");
+        currentTween?.Kill();
+        currentTween = DOTween.Sequence().SetUpdate(true);
+        currentTween.Append(BlackScreen.DOFade(1f, duration));
+        currentTween.Join(QuitGroup.DOFade(0f, duration));
+        currentTween.OnComplete(() =>
+        {
+            Application.Quit();
+            Debug.Log("Game is exiting");
+        });
+        currentTween.OnKill(() => currentTween = null);
     }
 }
