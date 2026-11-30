@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 64c1e38d2b265584488d597a461c18f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3281475817233006961
+    second: (ASSET)Sanctuary Room-TopLayer_0
+  - first:
+      213: -216137830302389646
+    second: (ASSET)Sanctuary Room-TopLayer_1
+  - first:
+      213: 1883159575122983541
+    second: (ASSET)Sanctuary Room-TopLayer_2
+  - first:
+      213: -841258498580431720
+    second: (ASSET)Sanctuary Room-TopLayer_3
+  - first:
+      213: -853430366625478695
+    second: (ASSET)Sanctuary Room-TopLayer_4
+  - first:
+      213: 8178046830266878732
+    second: (ASSET)Sanctuary Room-TopLayer_5
+  - first:
+      213: 2480692140193220397
+    second: (ASSET)Sanctuary Room-TopLayer_6
+  - first:
+      213: 6096478385736219016
+    second: (ASSET)Sanctuary Room-TopLayer_7
+  - first:
+      213: -3273215901134767100
+    second: (ASSET)Sanctuary Room-TopLayer_8
+  - first:
+      213: -6974687300477911574
+    second: (ASSET)Sanctuary Room-TopLayer_9
+  - first:
+      213: 9207895049255879674
+    second: (ASSET)Sanctuary Room-TopLayer_10
+  - first:
+      213: -6689296563265265201
+    second: (ASSET)Sanctuary Room-TopLayer_11
+  - first:
+      213: -600635222450751215
+    second: (ASSET)Sanctuary Room-TopLayer_12
+  - first:
+      213: -6785628987167562004
+    second: (ASSET)Sanctuary Room-TopLayer_13
+  - first:
+      213: -8482068822578366721
+    second: (ASSET)Sanctuary Room-TopLayer_14
+  - first:
+      213: 1233853523976838421
+    second: (ASSET)Sanctuary Room-TopLayer_15
+  - first:
+      213: -6950848479900045843
+    second: (ASSET)Sanctuary Room-TopLayer_16
+  - first:
+      213: 2223953679248065389
+    second: (ASSET)Sanctuary Room-TopLayer_17
+  - first:
+      213: -6725045229987960429
+    second: (ASSET)Sanctuary Room-TopLayer_18
+  - first:
+      213: -101382517786863922
+    second: (ASSET)Sanctuary Room-TopLayer_19
+  - first:
+      213: 1232502785236326656
+    second: (ASSET)Sanctuary Room-TopLayer_20
+  - first:
+      213: -8201961188082764136
+    second: (ASSET)Sanctuary Room-TopLayer_21
+  - first:
+      213: -8898478882387352728
+    second: (ASSET)Sanctuary Room-TopLayer_22
+  - first:
+      213: -6415690938632336422
+    second: (ASSET)Sanctuary Room-TopLayer_23
+  - first:
+      213: -226296447683579970
+    second: (ASSET)Sanctuary Room-TopLayer_24
+  - first:
+      213: 8882009426783896527
+    second: (ASSET)Sanctuary Room-TopLayer_25
+  - first:
+      213: -1777546320008192935
+    second: (ASSET)Sanctuary Room-TopLayer_26
+  - first:
+      213: 2184803932304480755
+    second: (ASSET)Sanctuary Room-TopLayer_27
+  - first:
+      213: 463295035054241015
+    second: (ASSET)Sanctuary Room-TopLayer_28
+  - first:
+      213: 777652325616977365
+    second: (ASSET)Sanctuary Room-TopLayer_29
+  - first:
+      213: -8884414075229884877
+    second: (ASSET)Sanctuary Room-TopLayer_30
+  - first:
+      213: -3794433587997997489
+    second: (ASSET)Sanctuary Room-TopLayer_31
+  - first:
+      213: 7468481703548509116
+    second: (ASSET)Sanctuary Room-TopLayer_32
+  - first:
+      213: 6554642715788587264
+    second: (ASSET)Sanctuary Room-TopLayer_33
+  - first:
+      213: 8354305874456220550
+    second: (ASSET)Sanctuary Room-TopLayer_34
+  - first:
+      213: -3264948773665483312
+    second: (ASSET)Sanctuary Room-TopLayer_35
+  - first:
+      213: 3529336690919367903
+    second: (ASSET)Sanctuary Room-TopLayer_36
+  - first:
+      213: 4601523892826405993
+    second: (ASSET)Sanctuary Room-TopLayer_37
+  - first:
+      213: -1235124725777631493
+    second: (ASSET)Sanctuary Room-TopLayer_38
+  - first:
+      213: 6768982683046639824
+    second: (ASSET)Sanctuary Room-TopLayer_39
+  - first:
+      213: 4764439260746352473
+    second: (ASSET)Sanctuary Room-TopLayer_40
+  - first:
+      213: 7947658578140950619
+    second: (ASSET)Sanctuary Room-TopLayer_41
+  - first:
+      213: -7714178259093472288
+    second: (ASSET)Sanctuary Room-TopLayer_42
+  - first:
+      213: 7563882664260686329
+    second: (ASSET)Sanctuary Room-TopLayer_43
+  - first:
+      213: 6523515473681628003
+    second: (ASSET)Sanctuary Room-TopLayer_44
+  - first:
+      213: -5094940971072843381
+    second: (ASSET)Sanctuary Room-TopLayer_45
+  - first:
+      213: -4110895952208151778
+    second: (ASSET)Sanctuary Room-TopLayer_46
+  - first:
+      213: -6878951822264658125
+    second: (ASSET)Sanctuary Room-TopLayer_47
+  - first:
+      213: -3669469601468963323
+    second: (ASSET)Sanctuary Room-TopLayer_48
+  - first:
+      213: 226689073102669740
+    second: (ASSET)Sanctuary Room-TopLayer_49
+  - first:
+      213: 4570046426079348971
+    second: (ASSET)Sanctuary Room-TopLayer_50
+  - first:
+      213: 354601213598218011
+    second: (ASSET)Sanctuary Room-TopLayer_51
+  - first:
+      213: -4785955459265805604
+    second: (ASSET)Sanctuary Room-TopLayer_52
+  - first:
+      213: -6402815746805541486
+    second: (ASSET)Sanctuary Room-TopLayer_53
+  - first:
+      213: 6908662861781620485
+    second: (ASSET)Sanctuary Room-TopLayer_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 588
+        height: 1080
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1714539aed42a8d20800000000000000
+      internalID: 3281475817233006961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_1
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1049
+        width: 77
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a6d4ad9cf100df0800000000000000
+      internalID: -216137830302389646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_2
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 949
+        width: 193
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ab49af7a3522a10800000000000000
+      internalID: 1883159575122983541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_3
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 0
+        width: 890
+        height: 1080
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cb5db4adf3354f0800000000000000
+      internalID: -841258498580431720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 907
+        width: 32
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7c1cc6a910824f0800000000000000
+      internalID: -853430366625478695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_5
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 840
+        width: 119
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b019253424e7170800000000000000
+      internalID: 8178046830266878732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_6
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 944
+        width: 59
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d270255bb503d6220800000000000000
+      internalID: 2480692140193220397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_7
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 802
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88977a29aca0b9450800000000000000
+      internalID: 6096478385736219016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_8
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 743
+        width: 50
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cb3bbea733392d0800000000000000
+      internalID: -3273215901134767100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_9
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 714
+        width: 44
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aedf59b8adee43f90800000000000000
+      internalID: -6974687300477911574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_10
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 760
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af389f303c309cf70800000000000000
+      internalID: 9207895049255879674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_11
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 772
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc125559738da23a0800000000000000
+      internalID: -6689296563265265201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_12
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 453
+        width: 167
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1193c3e827d1aa7f0800000000000000
+      internalID: -600635222450751215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_13
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 734
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6a842536a94d1a0800000000000000
+      internalID: -6785628987167562004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_14
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 737
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6fcc58853a94a80800000000000000
+      internalID: -8482068822578366721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_15
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 609
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51dd0892e378f1110800000000000000
+      internalID: 1233853523976838421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_16
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 556
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded6efb7220a98f90800000000000000
+      internalID: -6950848479900045843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_17
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 532
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63018896121dde10800000000000000
+      internalID: 2223953679248065389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_18
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 431
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399e1208ef6dba2a0800000000000000
+      internalID: -6725045229987960429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_19
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 378
+        width: 47
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec611e02321d79ef0800000000000000
+      internalID: -101382517786863922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_20
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 428
+        width: 120
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009d0bac0caba1110800000000000000
+      internalID: 1232502785236326656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_21
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 446
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89639ca51c7cc2e80800000000000000
+      internalID: -8201961188082764136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_22
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 406
+        width: 90
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 863acf54a90428480800000000000000
+      internalID: -8898478882387352728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_23
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 276
+        width: 271
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb80264513e6f6a0800000000000000
+      internalID: -6415690938632336422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_24
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 325
+        width: 90
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf23ed64980cdcf0800000000000000
+      internalID: -226296447683579970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_25
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 418
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc30027c38c334b70800000000000000
+      internalID: 8882009426783896527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_26
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 395
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95cdb103a03e457e0800000000000000
+      internalID: -1777546320008192935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_27
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 389
+        width: 26
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f992e0d99bf15e10800000000000000
+      internalID: 2184803932304480755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_28
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 415
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f43c963164fd6600800000000000000
+      internalID: 463295035054241015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_29
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 294
+        width: 173
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d508238ba6caca00800000000000000
+      internalID: 777652325616977365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_30
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 376
+        width: 87
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e2170687834b480800000000000000
+      internalID: -8884414075229884877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_31
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 317
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46819761c6775bc0800000000000000
+      internalID: -3794433587997997489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_32
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 336
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb53872a8065a760800000000000000
+      internalID: 7468481703548509116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_33
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 319
+        width: 117
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0013e2072d4c6fa50800000000000000
+      internalID: 6554642715788587264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_34
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 269
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6831ce70ee470f370800000000000000
+      internalID: 8354305874456220550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_35
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 249
+        width: 90
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d552d7836290b2d0800000000000000
+      internalID: -3264948773665483312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_36
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 283
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4600b6509baf030800000000000000
+      internalID: 3529336690919367903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_37
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 253
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cf361c995ebdf30800000000000000
+      internalID: 4601523892826405993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_38
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 217
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6f8ba1b94fbdee0800000000000000
+      internalID: -1235124725777631493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_39
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 248
+        width: 59
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8f3c9f2e140fd50800000000000000
+      internalID: 6768982683046639824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_40
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 212
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95706bab340be1240800000000000000
+      internalID: 4764439260746352473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_41
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 214
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b507d2a4e51cb4e60800000000000000
+      internalID: 7947658578140950619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_42
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 208
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb31bcaebbb1f490800000000000000
+      internalID: -7714178259093472288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_43
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 196
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f15efd353f48f860800000000000000
+      internalID: 7563882664260686329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_44
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 90
+        width: 214
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bbe8f92ce288a50800000000000000
+      internalID: 6523515473681628003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_45
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 167
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b819e935e222b49b0800000000000000
+      internalID: -5094940971072843381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_46
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 168
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bba0479e923f6c0800000000000000
+      internalID: -4110895952208151778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_47
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 150
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33793ee83cd0980a0800000000000000
+      internalID: -6878951822264658125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_48
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 152
+        width: 58
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5062952d6dc631dc0800000000000000
+      internalID: -3669469601468963323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_49
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 90
+        width: 112
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca74fbcc28c552300800000000000000
+      internalID: 226689073102669740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_50
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 93
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8c089e2011c6f30800000000000000
+      internalID: 4570046426079348971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_51
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 91
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17b17dccebcbe400800000000000000
+      internalID: 354601213598218011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_52
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 128
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2ce9bedded49db0800000000000000
+      internalID: -4785955459265805604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_53
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 121
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295d0697001a427a0800000000000000
+      internalID: -6402815746805541486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET)Sanctuary Room-TopLayer_54
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 92
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5075d65e44080ef50800000000000000
+      internalID: 6908662861781620485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      (ASSET)Sanctuary Room-TopLayer_0: 3281475817233006961
+      (ASSET)Sanctuary Room-TopLayer_1: -216137830302389646
+      (ASSET)Sanctuary Room-TopLayer_10: 9207895049255879674
+      (ASSET)Sanctuary Room-TopLayer_11: -6689296563265265201
+      (ASSET)Sanctuary Room-TopLayer_12: -600635222450751215
+      (ASSET)Sanctuary Room-TopLayer_13: -6785628987167562004
+      (ASSET)Sanctuary Room-TopLayer_14: -8482068822578366721
+      (ASSET)Sanctuary Room-TopLayer_15: 1233853523976838421
+      (ASSET)Sanctuary Room-TopLayer_16: -6950848479900045843
+      (ASSET)Sanctuary Room-TopLayer_17: 2223953679248065389
+      (ASSET)Sanctuary Room-TopLayer_18: -6725045229987960429
+      (ASSET)Sanctuary Room-TopLayer_19: -101382517786863922
+      (ASSET)Sanctuary Room-TopLayer_2: 1883159575122983541
+      (ASSET)Sanctuary Room-TopLayer_20: 1232502785236326656
+      (ASSET)Sanctuary Room-TopLayer_21: -8201961188082764136
+      (ASSET)Sanctuary Room-TopLayer_22: -8898478882387352728
+      (ASSET)Sanctuary Room-TopLayer_23: -6415690938632336422
+      (ASSET)Sanctuary Room-TopLayer_24: -226296447683579970
+      (ASSET)Sanctuary Room-TopLayer_25: 8882009426783896527
+      (ASSET)Sanctuary Room-TopLayer_26: -1777546320008192935
+      (ASSET)Sanctuary Room-TopLayer_27: 2184803932304480755
+      (ASSET)Sanctuary Room-TopLayer_28: 463295035054241015
+      (ASSET)Sanctuary Room-TopLayer_29: 777652325616977365
+      (ASSET)Sanctuary Room-TopLayer_3: -841258498580431720
+      (ASSET)Sanctuary Room-TopLayer_30: -8884414075229884877
+      (ASSET)Sanctuary Room-TopLayer_31: -3794433587997997489
+      (ASSET)Sanctuary Room-TopLayer_32: 7468481703548509116
+      (ASSET)Sanctuary Room-TopLayer_33: 6554642715788587264
+      (ASSET)Sanctuary Room-TopLayer_34: 8354305874456220550
+      (ASSET)Sanctuary Room-TopLayer_35: -3264948773665483312
+      (ASSET)Sanctuary Room-TopLayer_36: 3529336690919367903
+      (ASSET)Sanctuary Room-TopLayer_37: 4601523892826405993
+      (ASSET)Sanctuary Room-TopLayer_38: -1235124725777631493
+      (ASSET)Sanctuary Room-TopLayer_39: 6768982683046639824
+      (ASSET)Sanctuary Room-TopLayer_4: -853430366625478695
+      (ASSET)Sanctuary Room-TopLayer_40: 4764439260746352473
+      (ASSET)Sanctuary Room-TopLayer_41: 7947658578140950619
+      (ASSET)Sanctuary Room-TopLayer_42: -7714178259093472288
+      (ASSET)Sanctuary Room-TopLayer_43: 7563882664260686329
+      (ASSET)Sanctuary Room-TopLayer_44: 6523515473681628003
+      (ASSET)Sanctuary Room-TopLayer_45: -5094940971072843381
+      (ASSET)Sanctuary Room-TopLayer_46: -4110895952208151778
+      (ASSET)Sanctuary Room-TopLayer_47: -6878951822264658125
+      (ASSET)Sanctuary Room-TopLayer_48: -3669469601468963323
+      (ASSET)Sanctuary Room-TopLayer_49: 226689073102669740
+      (ASSET)Sanctuary Room-TopLayer_5: 8178046830266878732
+      (ASSET)Sanctuary Room-TopLayer_50: 4570046426079348971
+      (ASSET)Sanctuary Room-TopLayer_51: 354601213598218011
+      (ASSET)Sanctuary Room-TopLayer_52: -4785955459265805604
+      (ASSET)Sanctuary Room-TopLayer_53: -6402815746805541486
+      (ASSET)Sanctuary Room-TopLayer_54: 6908662861781620485
+      (ASSET)Sanctuary Room-TopLayer_6: 2480692140193220397
+      (ASSET)Sanctuary Room-TopLayer_7: 6096478385736219016
+      (ASSET)Sanctuary Room-TopLayer_8: -3273215901134767100
+      (ASSET)Sanctuary Room-TopLayer_9: -6974687300477911574
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

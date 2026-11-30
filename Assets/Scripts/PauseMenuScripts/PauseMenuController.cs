@@ -25,6 +25,9 @@ public class PauseMenuController : MonoBehaviour
     [SerializeField] private float duration = 0.4f;
     [SerializeField] private float stagger = 0.08f;
 
+    [Header("Audio")]
+    [SerializeField] AudioScript audioScript;
+
     private Sequence currentTween;
     private bool isOpen;
     private bool settingsOpen;
@@ -54,16 +57,19 @@ public class PauseMenuController : MonoBehaviour
                             ClosePauseMenu();
                         else
                             OpenPauseMenu();*/
-            if (isOpen)
+            if (settingsOpen)
             {
+                CloseSettings();
+                if (audioScript != null) audioScript.PlayOpenPageSFX();
+            }
+            else if (isOpen)
+            { 
                 ClosePauseMenu();
-                if (settingsOpen)
-                {
-                    CloseSettings();
-                }   
+                if (audioScript != null) audioScript.PlayOpenPageSFX();
             }
             else
                 OpenPauseMenu();
+                if (audioScript != null) audioScript.PlayOpenPageSFX();
         }
     }
 
@@ -164,33 +170,24 @@ public class PauseMenuController : MonoBehaviour
         currentTween.OnKill(() => currentTween = null);
     }
 
-    /*    public void TransitionToMain()
+    public void GoToMain()
+    {
+        currentTween?.Kill();
+        menuGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+
+        currentTween.Join(menuGroup.DOFade(0f, duration));
+
+        currentTween.Join(panel.DOScale(0f, duration));
+
+        currentTween.Join(overlay.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
         {
-            DontDestroyOnLoad(gameObject);
-            isOpen = true;
-
-            currentTween?.Kill();
-
-            currentTween = DOTween.Sequence().SetUpdate(true);
-
-            currentTween.Join(menuGroup.DOFade(0f, duration));
-
-            GoToMainMenu("Main Menu");
-        }*/
-
-    public void GoToMainMenu(string sceneName)
-    {
-        SceneManager.LoadScene(sceneName);
+            SceneManager.LoadScene("Main Menu");
+        });
     }
-
-/*    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
-    {
-        menuGroup.DOKill();
-        menuGroup.DOFade(0f, duration)
-            .SetUpdate(true)
-            .OnComplete(() => menuGroup.blocksRaycasts = false);
-    }*/
-
     private Sequence CreateButtonIntro()
     {
         Sequence buttons = DOTween.Sequence();
