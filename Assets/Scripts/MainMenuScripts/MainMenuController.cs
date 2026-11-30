@@ -27,6 +27,7 @@ public class MainMenuController : MonoBehaviour
     [SerializeField] CanvasGroup CreditsGroup;
     [SerializeField] CanvasGroup StartGroup;
     [SerializeField] CanvasGroup QuitGroup;
+    [SerializeField] CanvasGroup TutorialGroup;
 
     [Header("Timing")]
     [SerializeField] float duration = 0.4f;
@@ -38,6 +39,8 @@ public class MainMenuController : MonoBehaviour
     private bool isSettingsOpen;
     private bool isCreditsOpen;
     private bool isQuitOpen = false;
+
+    private bool isTutorialOpen = false;
 
     private void Awake()
     {
@@ -68,6 +71,10 @@ public class MainMenuController : MonoBehaviour
         StartGroup.blocksRaycasts = false;
         StartGroup.interactable = false;
 
+        TutorialGroup.alpha = 0;
+        TutorialGroup.blocksRaycasts = false;
+        TutorialGroup.interactable = false;
+
         currentTween?.Kill();
         currentTween = DOTween.Sequence().SetUpdate(true);
         currentTween.Append(BlackScreen.DOFade(0f, 2f));
@@ -95,6 +102,13 @@ public class MainMenuController : MonoBehaviour
         {
 
             QuitSceneClose();
+            if (audioScript != null) audioScript.PlayClickSFX();
+        }
+
+        if (isTutorialOpen && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+
+            TutorialSceneClose();
             if (audioScript != null) audioScript.PlayClickSFX();
         }
     }
@@ -283,6 +297,62 @@ public class MainMenuController : MonoBehaviour
         {
             Application.Quit();
             Debug.Log("Game is exiting");
+        });
+        currentTween.OnKill(() => currentTween = null);
+    }
+
+    // TUTORIAL --------------------------------------------
+
+    public void TutorialSceneOpen()
+    {
+        isTutorialOpen = true;
+        currentTween?.Kill();
+        MainMenuGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+        currentTween.Append(Overlay.DOFade(1f, duration));
+        currentTween.Join(TutorialGroup.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
+        {
+            TutorialGroup.blocksRaycasts = true;
+            TutorialGroup.interactable = true;
+        });
+
+        currentTween.OnKill(() => currentTween = null);
+    }
+
+    public void TutorialSceneClose()
+    {
+        isTutorialOpen = false;
+        currentTween?.Kill();
+
+        TutorialGroup.blocksRaycasts = false;
+        TutorialGroup.interactable = false;
+
+        MainMenuGroup.interactable = true;
+        currentTween = DOTween.Sequence().SetUpdate(true);
+        currentTween.Append(Overlay.DOFade(0f, duration));
+        currentTween.Join(TutorialGroup.DOFade(0f, duration));
+        currentTween.OnKill(() => currentTween = null);
+    }
+    public void GoToTutorialGame()
+    {
+        currentTween?.Kill();
+
+        QuitGroup.blocksRaycasts = false;
+
+        QuitGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+
+        currentTween.Join(TutorialGroup.DOFade(0f, duration));
+
+        currentTween.Join(BlackScreen.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
+        {
+            SceneManager.LoadScene("TutorialScene");
         });
         currentTween.OnKill(() => currentTween = null);
     }
