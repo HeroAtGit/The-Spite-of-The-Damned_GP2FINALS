@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 12584fcdf5191264995cd999a4d78ced
+guid: d23d4fd510a394a37ab65f8bfa88eff8
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -52,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -61,12 +61,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 1000
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -115,125 +115,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: (ASSET) Obstacles-vines2_0
-      rect:
-        serializedVersion: 2
-        x: 126
-        y: 875
-        width: 264
-        height: 265
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0b388f354cd8da9c0800000000000000
-      internalID: -3914316626753190992
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: (ASSET) Obstacles-vines2_1
-      rect:
-        serializedVersion: 2
-        x: 448
-        y: 1008
-        width: 140
-        height: 303
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 96390e4c9333b8580800000000000000
-      internalID: -8823902721693150359
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: (ASSET) Obstacles-vines2_2
-      rect:
-        serializedVersion: 2
-        x: 742
-        y: 972
-        width: 82
-        height: 190
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fffefe6da7e211620800000000000000
-      internalID: 2743024753172279295
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: (ASSET) Obstacles-vines2_3
-      rect:
-        serializedVersion: 2
-        x: 959
-        y: 1086
-        width: 178
-        height: 246
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 88fa4389c0839cb40800000000000000
-      internalID: 5460957649907789704
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: (ASSET) Obstacles-vines2_4
-      rect:
-        serializedVersion: 2
-        x: 1115
-        y: 932
-        width: 290
-        height: 269
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e6a7964183af39160800000000000000
-      internalID: 7031238562023045742
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: (ASSET) Obstacles-vines2_5
       rect:
         serializedVersion: 2
-        x: 51
-        y: 61
-        width: 1383
-        height: 1003
+        x: 52
+        y: 62
+        width: 1381
+        height: 1269
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: eac8b42eab4f44c19b4733552ad3050c
     internalID: 0
     vertices: []
     indices: 
