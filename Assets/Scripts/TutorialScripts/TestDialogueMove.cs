@@ -5,9 +5,6 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 public class TestDialogueMove : MonoBehaviour
 {
-    [Header("CanvasGroup")]
-    [SerializeField] CanvasGroup tutorialOverlay;
-
     public TextMeshProUGUI textComponent;
     public string[] lines;
 
