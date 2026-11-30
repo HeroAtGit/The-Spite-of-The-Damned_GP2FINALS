@@ -12,7 +12,12 @@ public class PlayerMovement : MonoBehaviour
     private bool isGrounded = false;
     private bool isJumping= false;
     private float jumpTimer;
+    private Animator animator;
 
+    private void Start()
+    { 
+        animator = GetComponent<Animator>();
+    }
 
     private void Update() 
     {
@@ -22,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
         {
             isJumping = true;
             rb.linearVelocity = Vector2.up * jumpForce;
+            animator.SetTrigger("Jump");
         }
 
         if (isJumping && Input.GetButton("Jump")) 
@@ -43,6 +49,11 @@ public class PlayerMovement : MonoBehaviour
             isJumping = false;
             jumpTimer = 0;
         }    
+////////slide down test
+        if (Input.GetKeyDown(KeyCode.A))
+        {
+            animator.SetTrigger("Down");
+        }
     }
 }
     
