@@ -51,12 +51,6 @@ public class PauseMenuController : MonoBehaviour
     {
         if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            /*            if (isOpen)
-                            CloseSettings();
-                        else if (isOpen)
-                            ClosePauseMenu();
-                        else
-                            OpenPauseMenu();*/
             if (settingsOpen)
             {
                 CloseSettings();
