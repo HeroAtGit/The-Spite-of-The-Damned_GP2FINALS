@@ -274,7 +274,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &10125217
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1058,7 +1058,7 @@ RectTransform:
   m_LocalScale: {x: 19.781622, y: 11.322375, z: 10.41138}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2056982656}
+  m_Father: {fileID: 1711877631}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -2287,7 +2287,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 657736365}
-  - {fileID: 1856952067}
+  - {fileID: 1439314501}
+  - {fileID: 1066326945}
   - {fileID: 7772779}
   m_Father: {fileID: 1711877631}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -3872,7 +3873,6 @@ GameObject:
   - component: {fileID: 657736365}
   - component: {fileID: 657736367}
   - component: {fileID: 657736366}
-  - component: {fileID: 657736368}
   m_Layer: 0
   m_Name: DialogueCounterText
   m_TagString: Untagged
@@ -3999,23 +3999,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 657736364}
   m_CullTransparentMesh: 1
---- !u!114 &657736368
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 657736364}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 091dc225f4ae7234cbff5e483fef4606, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueMover
-  textComponent: {fileID: 0}
-  dialogueCount: {fileID: 0}
-  lines: []
-  numberDialogue: []
-  textSpeed: 0
 --- !u!1 &692443167
 GameObject:
   m_ObjectHideFlags: 0
@@ -5145,12 +5128,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1369266272}
-  m_Father: {fileID: 1856952067}
+  m_Father: {fileID: 432463335}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -7.603035, y: 5.372924}
-  m_SizeDelta: {x: 38.1153, y: 26.9353}
+  m_AnchoredPosition: {x: -8.8622, y: 17.900005}
+  m_SizeDelta: {x: 49.6177, y: 33.1879}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &1066326946
 MonoBehaviour:
@@ -5196,9 +5179,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1377795496}
+      - m_Target: {fileID: 1711877632}
         m_TargetAssemblyTypeName: DialogueMover, Assembly-CSharp
-        m_MethodName: NextLine
+        m_MethodName: ComboOfNextLineandNextLineNumber
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6276,61 +6259,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1376137154}
   m_CullTransparentMesh: 1
---- !u!1 &1377795495
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1377795497}
-  - component: {fileID: 1377795496}
-  m_Layer: 0
-  m_Name: DialogueMover
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1377795496
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1377795495}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 091dc225f4ae7234cbff5e483fef4606, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DialogueMover
-  textComponent: {fileID: 7772780}
-  dialogueCount: {fileID: 0}
-  lines:
-  - Welcome to the Tutorial!!!
-  - You are the Middleman a judge in Sheol where the dead get sentenced by you.
-  - Now all the Shades you have wrongfully sentenced seek vengeance upon you.
-  - Even the very courthouse you have once served now attempts to end your life and
-    find a new replacement
-  - RUN FOR YOUR LIFE!!!!
-  numberDialogue: []
-  textSpeed: 0.07
---- !u!4 &1377795497
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1377795495}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1231.5592, y: 498.9031, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1401074618
 GameObject:
   m_ObjectHideFlags: 0
@@ -6716,12 +6644,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 582193148}
-  m_Father: {fileID: 1856952067}
+  m_Father: {fileID: 432463335}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -29.00307, y: 5.37292}
-  m_SizeDelta: {x: 38.1153, y: 26.9353}
+  m_AnchoredPosition: {x: -36.720425, y: 17.899994}
+  m_SizeDelta: {x: 49.6177, y: 33.1879}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &1439314502
 MonoBehaviour:
@@ -6767,7 +6695,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1377795496}
+      - m_Target: {fileID: 1711877632}
         m_TargetAssemblyTypeName: DialogueMover, Assembly-CSharp
         m_MethodName: PreviousLine
         m_Mode: 1
@@ -6776,7 +6704,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: PreviousLine
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1439314503
@@ -8022,6 +7950,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1711877631}
+  - component: {fileID: 1711877632}
   m_Layer: 5
   m_Name: TutorialGuide
   m_TagString: Untagged
@@ -8041,6 +7970,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 195292449}
   - {fileID: 1376137155}
   - {fileID: 432463335}
   m_Father: {fileID: 2056982656}
@@ -8050,6 +7980,48 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 695.2259, y: 401.45}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1711877632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711877630}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 091dc225f4ae7234cbff5e483fef4606, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueMover
+  textComponent: {fileID: 7772780}
+  dialogueCount: {fileID: 657736366}
+  lines:
+  - Welcome to the Tutorial!!!
+  - You are the Middleman a judge in Sheol where the dead get sentenced by you.
+  - Now all the Shades you have wrongfully sentenced seek vengeance upon you.
+  - Even the very courthouse you have once served now attempts to end your life and
+    find a new replacement
+  - Press SPACE to jump over obstacles and platforms
+  - 'Press CTRL to slide to go under obstacles '
+  - You have 3 Hearts on the top left that will go down each time you take damage
+  - Your skull on the top left is your mask holder
+  - You can collect the Mask of Judgement or the Mask of Justice during each level.
+  - Press F to interact and use them to gain a power-up
+  - Talk to me later in the sanctuary room. But for now...
+  - RUN FOR YOUR LIFE!!!!
+  numberDialogue:
+  - 1/12
+  - 2/12
+  - 3/12
+  - 4/12
+  - 5/12
+  - 6/12
+  - 7/12
+  - 8/12
+  - 9/12
+  - 10/12
+  - 11/12
+  - 12/12
+  textSpeed: 0.07
 --- !u!1 &1743005555
 GameObject:
   m_ObjectHideFlags: 0
@@ -8556,43 +8528,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 10}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &1856952066
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1856952067}
-  m_Layer: 0
-  m_Name: ButtonArrows
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1856952067
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1856952066}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1439314501}
-  - {fileID: 1066326945}
-  m_Father: {fileID: 432463335}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 68.58935, y: -33.9}
-  m_SizeDelta: {x: 36.606106, y: 10.74584}
-  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1969922352
 GameObject:
   m_ObjectHideFlags: 0
@@ -8953,7 +8888,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 350645655}
-  - {fileID: 195292449}
   - {fileID: 1711877631}
   - {fileID: 574900287}
   - {fileID: 196840212}
@@ -9397,5 +9331,4 @@ SceneRoots:
   - {fileID: 2056982656}
   - {fileID: 1353134812}
   - {fileID: 1680819740}
-  - {fileID: 1377795497}
   - {fileID: 1501235237}
