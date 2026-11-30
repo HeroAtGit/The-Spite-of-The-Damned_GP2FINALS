@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: f408b0bff018b4c9a97bad42b58500b6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3396916516284293157
+    second: MiddleManSpriteSheet_0
+  - first:
+      213: 8090430439649733803
+    second: MiddleManSpriteSheet_1
+  - first:
+      213: -9139838728356596050
+    second: MiddleManSpriteSheet_2
+  - first:
+      213: -6525773972239711670
+    second: MiddleManSpriteSheet_3
+  - first:
+      213: -1410574637889845441
+    second: MiddleManSpriteSheet_4
+  - first:
+      213: -6570474637255514288
+    second: MiddleManSpriteSheet_5
+  - first:
+      213: 2200656957925288516
+    second: MiddleManSpriteSheet_6
+  - first:
+      213: -6443780655055078694
+    second: MiddleManSpriteSheet_7
+  - first:
+      213: -6092029476554829956
+    second: MiddleManSpriteSheet_8
+  - first:
+      213: -250859231678483046
+    second: MiddleManSpriteSheet_9
+  - first:
+      213: 2239455787078920404
+    second: MiddleManSpriteSheet_10
+  - first:
+      213: 7696420631983813684
+    second: MiddleManSpriteSheet_11
+  - first:
+      213: -4801899957141976316
+    second: MiddleManSpriteSheet_12
+  - first:
+      213: 829318884154711077
+    second: MiddleManSpriteSheet_13
+  - first:
+      213: -3173242809067542675
+    second: MiddleManSpriteSheet_14
+  - first:
+      213: 2237618701559669029
+    second: MiddleManSpriteSheet_15
+  - first:
+      213: -6012112738483609180
+    second: MiddleManSpriteSheet_16
+  - first:
+      213: 6062543286503869861
+    second: MiddleManSpriteSheet_17
+  - first:
+      213: 222307785405970778
+    second: MiddleManSpriteSheet_18
+  - first:
+      213: 445794682136588875
+    second: MiddleManSpriteSheet_19
+  - first:
+      213: -7305598667459978807
+    second: MiddleManSpriteSheet_20
+  - first:
+      213: 2301444465597940570
+    second: MiddleManSpriteSheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 250
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 2299
+        width: 31
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52068cce295442f20800000000000000
+      internalID: 3396916516284293157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 2297
+        width: 56
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac6453be9bf64070800000000000000
+      internalID: 8090430439649733803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1717
+        width: 379
+        height: 514
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea672fbf915c82180800000000000000
+      internalID: -9139838728356596050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1714
+        width: 456
+        height: 559
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a428924b52bcf65a0800000000000000
+      internalID: -6525773972239711670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 1716
+        width: 454
+        height: 507
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37866327d1ac6ce0800000000000000
+      internalID: -1410574637889845441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1717
+        width: 379
+        height: 514
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057eba8112cf0d4a0800000000000000
+      internalID: -6570474637255514288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 1725
+        width: 426
+        height: 540
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ae0a9f7dd4a8e10800000000000000
+      internalID: 2200656957925288516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 1722
+        width: 454
+        height: 507
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada78e482a71396a0800000000000000
+      internalID: -6443780655055078694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1028
+        width: 344
+        height: 592
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f8db0d773c47ba0800000000000000
+      internalID: -6092029476554829956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1090
+        width: 411
+        height: 513
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a953d2f9bd4c48cf0800000000000000
+      internalID: -250859231678483046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 964
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d828075c25241f10800000000000000
+      internalID: 2239455787078920404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 966
+        width: 61
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434f16399cd2fca60800000000000000
+      internalID: 7696420631983813684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 969
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bc6973e693c5db0800000000000000
+      internalID: -4801899957141976316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 500
+        width: 534
+        height: 458
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c90979125528b00800000000000000
+      internalID: 829318884154711077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 496
+        width: 534
+        height: 584
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67677b4a7066f3d0800000000000000
+      internalID: -3173242809067542675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 417
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5212c398a5e9d0f10800000000000000
+      internalID: 2237618701559669029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 416
+        width: 36
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a16511615fa09ca0800000000000000
+      internalID: -6012112738483609180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 416
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ad0e739ffa722450800000000000000
+      internalID: 6062543286503869861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 415
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a593de3c0cbc51300800000000000000
+      internalID: 222307785405970778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 418
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b427287c6e7cf2600800000000000000
+      internalID: 445794682136588875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 418
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c91b7af7bc4d9a90800000000000000
+      internalID: -7305598667459978807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleManSpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 418
+        width: 58
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5301424c8f50ff10800000000000000
+      internalID: 2301444465597940570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5376039114a82459bb4eaee73dd0fc9f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MiddleManSpriteSheet_0: 3396916516284293157
+      MiddleManSpriteSheet_1: 8090430439649733803
+      MiddleManSpriteSheet_10: 2239455787078920404
+      MiddleManSpriteSheet_11: 7696420631983813684
+      MiddleManSpriteSheet_12: -4801899957141976316
+      MiddleManSpriteSheet_13: 829318884154711077
+      MiddleManSpriteSheet_14: -3173242809067542675
+      MiddleManSpriteSheet_15: 2237618701559669029
+      MiddleManSpriteSheet_16: -6012112738483609180
+      MiddleManSpriteSheet_17: 6062543286503869861
+      MiddleManSpriteSheet_18: 222307785405970778
+      MiddleManSpriteSheet_19: 445794682136588875
+      MiddleManSpriteSheet_2: -9139838728356596050
+      MiddleManSpriteSheet_20: -7305598667459978807
+      MiddleManSpriteSheet_21: 2301444465597940570
+      MiddleManSpriteSheet_3: -6525773972239711670
+      MiddleManSpriteSheet_4: -1410574637889845441
+      MiddleManSpriteSheet_5: -6570474637255514288
+      MiddleManSpriteSheet_6: 2200656957925288516
+      MiddleManSpriteSheet_7: -6443780655055078694
+      MiddleManSpriteSheet_8: -6092029476554829956
+      MiddleManSpriteSheet_9: -250859231678483046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
