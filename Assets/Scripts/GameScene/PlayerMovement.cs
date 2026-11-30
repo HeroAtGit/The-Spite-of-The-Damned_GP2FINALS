@@ -27,7 +27,7 @@ public class PlayerMovement : MonoBehaviour
         {
             isJumping = true;
             rb.linearVelocity = Vector2.up * jumpForce;
-            animator.SetTrigger("Jump");
+            
         }
 
         if (isJumping && Input.GetButton("Jump")) 
@@ -35,24 +35,33 @@ public class PlayerMovement : MonoBehaviour
             if (jumpTimer < jumpTime)
             {
                 rb.linearVelocity = Vector2.up * jumpForce;
-
                 jumpTimer += Time.deltaTime;
+                animator.SetBool("Jumping", true);
             }
             else
             {
                 isJumping = false;
             }
+            
         }
+        if (isGrounded == true)
+            {
+                animator.SetBool("Jumping", false);
+            }
 
         if (Input.GetButtonUp("Jump"))
         {
             isJumping = false;
             jumpTimer = 0;
         }    
-////////slide down test
+// slide down test
         if (Input.GetKeyDown(KeyCode.A))
         {
-            animator.SetTrigger("Down");
+            animator.SetBool("Sliding", true);
+        }
+        if (Input.GetKeyUp(KeyCode.A))
+        {
+            animator.SetBool("Sliding", false);
         }
     }
 }
