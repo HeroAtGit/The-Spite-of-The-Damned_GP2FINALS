@@ -474,10 +474,10 @@ TextureImporter:
       name: MiddleManSpriteSheet_14
       rect:
         serializedVersion: 2
-        x: 708
+        x: 705
         y: 496
         width: 534
-        height: 324
+        height: 584
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
