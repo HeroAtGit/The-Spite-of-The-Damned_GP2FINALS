@@ -1,0 +1,787 @@
+fileFormatVersion: 2
+guid: e608b51b9c0ed4b1291679fcf5d2ca8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3754027814408644456
+    second: (ASSET) OBSTACLES- Lantern_0
+  - first:
+      213: 8274674616623152902
+    second: (ASSET) OBSTACLES- Lantern_1
+  - first:
+      213: 3133925784797655808
+    second: (ASSET) OBSTACLES- Lantern_2
+  - first:
+      213: 170901259899030519
+    second: (ASSET) OBSTACLES- Lantern_3
+  - first:
+      213: -7645398442649876716
+    second: (ASSET) OBSTACLES- Lantern_4
+  - first:
+      213: -1041003692997537495
+    second: (ASSET) OBSTACLES- Lantern_5
+  - first:
+      213: -3541933811831943669
+    second: (ASSET) OBSTACLES- Lantern_6
+  - first:
+      213: -1122072945595095175
+    second: (ASSET) OBSTACLES- Lantern_7
+  - first:
+      213: 2841591631707061486
+    second: (ASSET) OBSTACLES- Lantern_8
+  - first:
+      213: 8692626149246234487
+    second: (ASSET) OBSTACLES- Lantern_9
+  - first:
+      213: -1076980683140841222
+    second: (ASSET) OBSTACLES- Lantern_10
+  - first:
+      213: -3858548610063555999
+    second: (ASSET) OBSTACLES- Lantern_11
+  - first:
+      213: 7546252199803434486
+    second: (ASSET) OBSTACLES- Lantern_12
+  - first:
+      213: -4939614613201486446
+    second: (ASSET) OBSTACLES- Lantern_13
+  - first:
+      213: 2861515973452666806
+    second: (ASSET) OBSTACLES- Lantern_14
+  - first:
+      213: 4664404531969158322
+    second: (ASSET) OBSTACLES- Lantern_15
+  - first:
+      213: 8936873232077250928
+    second: (ASSET) OBSTACLES- Lantern_16
+  - first:
+      213: 7008728982165911847
+    second: (ASSET) OBSTACLES- Lantern_17
+  - first:
+      213: -1561705595028260107
+    second: (ASSET) OBSTACLES- Lantern_18
+  - first:
+      213: 3895051724822474114
+    second: (ASSET) OBSTACLES- Lantern_19
+  - first:
+      213: 41288067099219157
+    second: (ASSET) OBSTACLES- Lantern_20
+  - first:
+      213: -8997709906301248723
+    second: (ASSET) OBSTACLES- Lantern_21
+  - first:
+      213: -6228589929995633903
+    second: (ASSET) OBSTACLES- Lantern_22
+  - first:
+      213: -6173048498544966276
+    second: (ASSET) OBSTACLES- Lantern_23
+  - first:
+      213: 4649030658096780814
+    second: (ASSET) OBSTACLES- Lantern_24
+  - first:
+      213: 893195947742881274
+    second: (ASSET) OBSTACLES- Lantern_25
+  - first:
+      213: -4617195354735861524
+    second: (ASSET) OBSTACLES- Lantern_26
+  - first:
+      213: -1664053038002029229
+    second: (ASSET) OBSTACLES- Lantern_27
+  - first:
+      213: 8358942799612416889
+    second: (ASSET) OBSTACLES- Lantern_28
+  - first:
+      213: 9061511769514252463
+    second: (ASSET) OBSTACLES- Lantern_29
+  - first:
+      213: -6377632880912714811
+    second: (ASSET) OBSTACLES- Lantern_30
+  - first:
+      213: -2244815496958635830
+    second: (ASSET) OBSTACLES- Lantern_31
+  - first:
+      213: -8894634636576310084
+    second: (ASSET) OBSTACLES- Lantern_32
+  - first:
+      213: -8418374681920325342
+    second: (ASSET) OBSTACLES- Lantern_33
+  - first:
+      213: 2918363272790783491
+    second: (ASSET) OBSTACLES- Lantern_34
+  - first:
+      213: -8661896185999814490
+    second: (ASSET) OBSTACLES- Lantern_35
+  - first:
+      213: 4041970381886123955
+    second: (ASSET) OBSTACLES- Lantern_36
+  - first:
+      213: -1890079665355020382
+    second: (ASSET) OBSTACLES- Lantern_37
+  - first:
+      213: 2565322797681378029
+    second: (ASSET) OBSTACLES- Lantern_38
+  - first:
+      213: 956349983045282089
+    second: (ASSET) OBSTACLES- Lantern_39
+  - first:
+      213: 8546329753134170271
+    second: (ASSET) OBSTACLES- Lantern_40
+  - first:
+      213: -9205611486058401831
+    second: (ASSET) OBSTACLES- Lantern_41
+  - first:
+      213: 2318666181607726460
+    second: (ASSET) OBSTACLES- Lantern_42
+  - first:
+      213: 2016226855952847459
+    second: (ASSET) OBSTACLES- Lantern_43
+  - first:
+      213: -5348140390775383407
+    second: (ASSET) OBSTACLES- Lantern_44
+  - first:
+      213: 6886507031347176450
+    second: (ASSET) OBSTACLES- Lantern_45
+  - first:
+      213: 8082272738632823718
+    second: (ASSET) OBSTACLES- Lantern_46
+  - first:
+      213: -6892957930334914912
+    second: (ASSET) OBSTACLES- Lantern_47
+  - first:
+      213: 1107153212092221341
+    second: (ASSET) OBSTACLES- Lantern_48
+  - first:
+      213: -8807856507054410638
+    second: (ASSET) OBSTACLES- Lantern_49
+  - first:
+      213: -461225365977988168
+    second: (ASSET) OBSTACLES- Lantern_50
+  - first:
+      213: -3612915766159401979
+    second: (ASSET) OBSTACLES- Lantern_51
+  - first:
+      213: 1145003272761883175
+    second: (ASSET) OBSTACLES- Lantern_52
+  - first:
+      213: 6987945957383105433
+    second: (ASSET) OBSTACLES- Lantern_53
+  - first:
+      213: 3300636656013406374
+    second: (ASSET) OBSTACLES- Lantern_54
+  - first:
+      213: 2591375441095994873
+    second: (ASSET) OBSTACLES- Lantern_55
+  - first:
+      213: -4498381877493869243
+    second: (ASSET) OBSTACLES- Lantern_56
+  - first:
+      213: -4961929622735592101
+    second: (ASSET) OBSTACLES- Lantern_57
+  - first:
+      213: 2980299230588724322
+    second: (ASSET) OBSTACLES- Lantern_58
+  - first:
+      213: 6814119878959380867
+    second: (ASSET) OBSTACLES- Lantern_59
+  - first:
+      213: -5968753812269195457
+    second: (ASSET) OBSTACLES- Lantern_60
+  - first:
+      213: -3761276909900026010
+    second: (ASSET) OBSTACLES- Lantern_61
+  - first:
+      213: -4050630632821406715
+    second: (ASSET) OBSTACLES- Lantern_62
+  - first:
+      213: 5469590759543787682
+    second: (ASSET) OBSTACLES- Lantern_63
+  - first:
+      213: 654563353183375004
+    second: (ASSET) OBSTACLES- Lantern_64
+  - first:
+      213: -7889209110060138666
+    second: (ASSET) OBSTACLES- Lantern_65
+  - first:
+      213: 3934980348541589845
+    second: (ASSET) OBSTACLES- Lantern_66
+  - first:
+      213: 4394033666926267113
+    second: (ASSET) OBSTACLES- Lantern_67
+  - first:
+      213: -5919573571651262952
+    second: (ASSET) OBSTACLES- Lantern_68
+  - first:
+      213: -2571684897718293649
+    second: (ASSET) OBSTACLES- Lantern_69
+  - first:
+      213: -1293984249293519772
+    second: (ASSET) OBSTACLES- Lantern_70
+  - first:
+      213: -6775764451850506182
+    second: (ASSET) OBSTACLES- Lantern_71
+  - first:
+      213: -245978032636051552
+    second: (ASSET) OBSTACLES- Lantern_72
+  - first:
+      213: 2674296229617141335
+    second: (ASSET) OBSTACLES- Lantern_73
+  - first:
+      213: -2435788222822021368
+    second: (ASSET) OBSTACLES- Lantern_74
+  - first:
+      213: 4743722364507810241
+    second: (ASSET) OBSTACLES- Lantern_75
+  - first:
+      213: -5000560594811432926
+    second: (ASSET) OBSTACLES- Lantern_76
+  - first:
+      213: 1219258606378885986
+    second: (ASSET) OBSTACLES- Lantern_77
+  - first:
+      213: 2801828953140769200
+    second: (ASSET) OBSTACLES- Lantern_78
+  - first:
+      213: 173027135933035723
+    second: (ASSET) OBSTACLES- Lantern_79
+  - first:
+      213: 6024496560472146327
+    second: (ASSET) OBSTACLES- Lantern_80
+  - first:
+      213: -5651328394199548907
+    second: (ASSET) OBSTACLES- Lantern_81
+  - first:
+      213: 5763341160047382764
+    second: (ASSET) OBSTACLES- Lantern_82
+  - first:
+      213: 2695291800587604037
+    second: (ASSET) OBSTACLES- Lantern_83
+  - first:
+      213: -9048122482108793309
+    second: (ASSET) OBSTACLES- Lantern_84
+  - first:
+      213: 6006594774061377294
+    second: (ASSET) OBSTACLES- Lantern_85
+  - first:
+      213: 6767232220030286468
+    second: (ASSET) OBSTACLES- Lantern_86
+  - first:
+      213: 3932986172037432870
+    second: (ASSET) OBSTACLES- Lantern_87
+  - first:
+      213: -7519557553251718017
+    second: (ASSET) OBSTACLES- Lantern_88
+  - first:
+      213: -3665426288581385161
+    second: (ASSET) OBSTACLES- Lantern_89
+  - first:
+      213: -2768952421764892078
+    second: (ASSET) OBSTACLES- Lantern_90
+  - first:
+      213: -2636165083746704556
+    second: (ASSET) OBSTACLES- Lantern_91
+  - first:
+      213: 5835166884760178014
+    second: (ASSET) OBSTACLES- Lantern_92
+  - first:
+      213: 622126553187573117
+    second: (ASSET) OBSTACLES- Lantern_93
+  - first:
+      213: 5886673854900389945
+    second: (ASSET) OBSTACLES- Lantern_94
+  - first:
+      213: -5161044367861239305
+    second: (ASSET) OBSTACLES- Lantern_95
+  - first:
+      213: 7341992642391183136
+    second: (ASSET) OBSTACLES- Lantern_96
+  - first:
+      213: -7128344692975311467
+    second: (ASSET) OBSTACLES- Lantern_97
+  - first:
+      213: -2795192719156182603
+    second: (ASSET) OBSTACLES- Lantern_98
+  - first:
+      213: 2188877242640931992
+    second: (ASSET) OBSTACLES- Lantern_99
+  - first:
+      213: -4688732089151491686
+    second: (ASSET) OBSTACLES- Lantern_100
+  - first:
+      213: -8996336092331097817
+    second: (ASSET) OBSTACLES- Lantern_101
+  - first:
+      213: 6073467997931571239
+    second: (ASSET) OBSTACLES- Lantern_102
+  - first:
+      213: -8785833211531832430
+    second: (ASSET) OBSTACLES- Lantern_103
+  - first:
+      213: 6267794659240387438
+    second: (ASSET) OBSTACLES- Lantern_104
+  - first:
+      213: 5220211975565127576
+    second: (ASSET) OBSTACLES- Lantern_105
+  - first:
+      213: 3712857052252597309
+    second: (ASSET) OBSTACLES- Lantern_106
+  - first:
+      213: 5873577586102902738
+    second: (ASSET) OBSTACLES- Lantern_107
+  - first:
+      213: 1175011000512491693
+    second: (ASSET) OBSTACLES- Lantern_108
+  - first:
+      213: 6518449826977056105
+    second: (ASSET) OBSTACLES- Lantern_109
+  - first:
+      213: -495516615992152678
+    second: (ASSET) OBSTACLES- Lantern_110
+  - first:
+      213: -8741903666081264478
+    second: (ASSET) OBSTACLES- Lantern_111
+  - first:
+      213: -8893376927732122671
+    second: (ASSET) OBSTACLES- Lantern_112
+  - first:
+      213: 8272033572649922168
+    second: (ASSET) OBSTACLES- Lantern_113
+  - first:
+      213: 7301656008415033605
+    second: (ASSET) OBSTACLES- Lantern_114
+  - first:
+      213: 1182288853681099062
+    second: (ASSET) OBSTACLES- Lantern_115
+  - first:
+      213: -3204580531603839517
+    second: (ASSET) OBSTACLES- Lantern_116
+  - first:
+      213: -8695729886207896291
+    second: (ASSET) OBSTACLES- Lantern_117
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_0
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 180
+        width: 181
+        height: 870
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8989c3da79307ebc0800000000000000
+      internalID: -3754027814408644456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_1
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 60
+        width: 164
+        height: 991
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b65a3c8480bba410da2ee29aec9538ba
+      internalID: 8274674616623152902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_2
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 301
+        width: 173
+        height: 750
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0eaf3053cd6844b0a24e6920e6d4217
+      internalID: 3133925784797655808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_3
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 424
+        width: 179
+        height: 627
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7304b18368bfb44e487b22c768f3219c
+      internalID: 170901259899030519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_4
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 581
+        width: 174
+        height: 470
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e935ea87f0df84c6ca46e779393333c9
+      internalID: -7645398442649876716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_5
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 703
+        width: 163
+        height: 348
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6674d8fe1ba49490f8f40c90e960269f
+      internalID: -1041003692997537495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_6
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 778
+        width: 184
+        height: 273
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a728719eaff394efeacfa80f5c6aa9e0
+      internalID: -3541933811831943669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_7
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 807
+        width: 173
+        height: 244
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcb35901b2cbe49dc9dcff12c09d1d0e
+      internalID: -1122072945595095175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: (ASSET) OBSTACLES- Lantern_8
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 807
+        width: 173
+        height: 244
+      alignment: 1
+      pivot: {x: 0, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91a40f47fe28d4c98a7bcdad079ab0be
+      internalID: 2841591631707061486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 649782d08da3f4116a9f017cdb2c9563
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      (ASSET) OBSTACLES- Lantern_0: -3754027814408644456
+      (ASSET) OBSTACLES- Lantern_1: 8274674616623152902
+      (ASSET) OBSTACLES- Lantern_10: -1076980683140841222
+      (ASSET) OBSTACLES- Lantern_100: -4688732089151491686
+      (ASSET) OBSTACLES- Lantern_101: -8996336092331097817
+      (ASSET) OBSTACLES- Lantern_102: 6073467997931571239
+      (ASSET) OBSTACLES- Lantern_103: -8785833211531832430
+      (ASSET) OBSTACLES- Lantern_104: 6267794659240387438
+      (ASSET) OBSTACLES- Lantern_105: 5220211975565127576
+      (ASSET) OBSTACLES- Lantern_106: 3712857052252597309
+      (ASSET) OBSTACLES- Lantern_107: 5873577586102902738
+      (ASSET) OBSTACLES- Lantern_108: 1175011000512491693
+      (ASSET) OBSTACLES- Lantern_109: 6518449826977056105
+      (ASSET) OBSTACLES- Lantern_11: -3858548610063555999
+      (ASSET) OBSTACLES- Lantern_110: -495516615992152678
+      (ASSET) OBSTACLES- Lantern_111: -8741903666081264478
+      (ASSET) OBSTACLES- Lantern_112: -8893376927732122671
+      (ASSET) OBSTACLES- Lantern_113: 8272033572649922168
+      (ASSET) OBSTACLES- Lantern_114: 7301656008415033605
+      (ASSET) OBSTACLES- Lantern_115: 1182288853681099062
+      (ASSET) OBSTACLES- Lantern_116: -3204580531603839517
+      (ASSET) OBSTACLES- Lantern_117: -8695729886207896291
+      (ASSET) OBSTACLES- Lantern_12: 7546252199803434486
+      (ASSET) OBSTACLES- Lantern_13: -4939614613201486446
+      (ASSET) OBSTACLES- Lantern_14: 2861515973452666806
+      (ASSET) OBSTACLES- Lantern_15: 4664404531969158322
+      (ASSET) OBSTACLES- Lantern_16: 8936873232077250928
+      (ASSET) OBSTACLES- Lantern_17: 7008728982165911847
+      (ASSET) OBSTACLES- Lantern_18: -1561705595028260107
+      (ASSET) OBSTACLES- Lantern_19: 3895051724822474114
+      (ASSET) OBSTACLES- Lantern_2: 3133925784797655808
+      (ASSET) OBSTACLES- Lantern_20: 41288067099219157
+      (ASSET) OBSTACLES- Lantern_21: -8997709906301248723
+      (ASSET) OBSTACLES- Lantern_22: -6228589929995633903
+      (ASSET) OBSTACLES- Lantern_23: -6173048498544966276
+      (ASSET) OBSTACLES- Lantern_24: 4649030658096780814
+      (ASSET) OBSTACLES- Lantern_25: 893195947742881274
+      (ASSET) OBSTACLES- Lantern_26: -4617195354735861524
+      (ASSET) OBSTACLES- Lantern_27: -1664053038002029229
+      (ASSET) OBSTACLES- Lantern_28: 8358942799612416889
+      (ASSET) OBSTACLES- Lantern_29: 9061511769514252463
+      (ASSET) OBSTACLES- Lantern_3: 170901259899030519
+      (ASSET) OBSTACLES- Lantern_30: -6377632880912714811
+      (ASSET) OBSTACLES- Lantern_31: -2244815496958635830
+      (ASSET) OBSTACLES- Lantern_32: -8894634636576310084
+      (ASSET) OBSTACLES- Lantern_33: -8418374681920325342
+      (ASSET) OBSTACLES- Lantern_34: 2918363272790783491
+      (ASSET) OBSTACLES- Lantern_35: -8661896185999814490
+      (ASSET) OBSTACLES- Lantern_36: 4041970381886123955
+      (ASSET) OBSTACLES- Lantern_37: -1890079665355020382
+      (ASSET) OBSTACLES- Lantern_38: 2565322797681378029
+      (ASSET) OBSTACLES- Lantern_39: 956349983045282089
+      (ASSET) OBSTACLES- Lantern_4: -7645398442649876716
+      (ASSET) OBSTACLES- Lantern_40: 8546329753134170271
+      (ASSET) OBSTACLES- Lantern_41: -9205611486058401831
+      (ASSET) OBSTACLES- Lantern_42: 2318666181607726460
+      (ASSET) OBSTACLES- Lantern_43: 2016226855952847459
+      (ASSET) OBSTACLES- Lantern_44: -5348140390775383407
+      (ASSET) OBSTACLES- Lantern_45: 6886507031347176450
+      (ASSET) OBSTACLES- Lantern_46: 8082272738632823718
+      (ASSET) OBSTACLES- Lantern_47: -6892957930334914912
+      (ASSET) OBSTACLES- Lantern_48: 1107153212092221341
+      (ASSET) OBSTACLES- Lantern_49: -8807856507054410638
+      (ASSET) OBSTACLES- Lantern_5: -1041003692997537495
+      (ASSET) OBSTACLES- Lantern_50: -461225365977988168
+      (ASSET) OBSTACLES- Lantern_51: -3612915766159401979
+      (ASSET) OBSTACLES- Lantern_52: 1145003272761883175
+      (ASSET) OBSTACLES- Lantern_53: 6987945957383105433
+      (ASSET) OBSTACLES- Lantern_54: 3300636656013406374
+      (ASSET) OBSTACLES- Lantern_55: 2591375441095994873
+      (ASSET) OBSTACLES- Lantern_56: -4498381877493869243
+      (ASSET) OBSTACLES- Lantern_57: -4961929622735592101
+      (ASSET) OBSTACLES- Lantern_58: 2980299230588724322
+      (ASSET) OBSTACLES- Lantern_59: 6814119878959380867
+      (ASSET) OBSTACLES- Lantern_6: -3541933811831943669
+      (ASSET) OBSTACLES- Lantern_60: -5968753812269195457
+      (ASSET) OBSTACLES- Lantern_61: -3761276909900026010
+      (ASSET) OBSTACLES- Lantern_62: -4050630632821406715
+      (ASSET) OBSTACLES- Lantern_63: 5469590759543787682
+      (ASSET) OBSTACLES- Lantern_64: 654563353183375004
+      (ASSET) OBSTACLES- Lantern_65: -7889209110060138666
+      (ASSET) OBSTACLES- Lantern_66: 3934980348541589845
+      (ASSET) OBSTACLES- Lantern_67: 4394033666926267113
+      (ASSET) OBSTACLES- Lantern_68: -5919573571651262952
+      (ASSET) OBSTACLES- Lantern_69: -2571684897718293649
+      (ASSET) OBSTACLES- Lantern_7: -1122072945595095175
+      (ASSET) OBSTACLES- Lantern_70: -1293984249293519772
+      (ASSET) OBSTACLES- Lantern_71: -6775764451850506182
+      (ASSET) OBSTACLES- Lantern_72: -245978032636051552
+      (ASSET) OBSTACLES- Lantern_73: 2674296229617141335
+      (ASSET) OBSTACLES- Lantern_74: -2435788222822021368
+      (ASSET) OBSTACLES- Lantern_75: 4743722364507810241
+      (ASSET) OBSTACLES- Lantern_76: -5000560594811432926
+      (ASSET) OBSTACLES- Lantern_77: 1219258606378885986
+      (ASSET) OBSTACLES- Lantern_78: 2801828953140769200
+      (ASSET) OBSTACLES- Lantern_79: 173027135933035723
+      (ASSET) OBSTACLES- Lantern_8: 2841591631707061486
+      (ASSET) OBSTACLES- Lantern_80: 6024496560472146327
+      (ASSET) OBSTACLES- Lantern_81: -5651328394199548907
+      (ASSET) OBSTACLES- Lantern_82: 5763341160047382764
+      (ASSET) OBSTACLES- Lantern_83: 2695291800587604037
+      (ASSET) OBSTACLES- Lantern_84: -9048122482108793309
+      (ASSET) OBSTACLES- Lantern_85: 6006594774061377294
+      (ASSET) OBSTACLES- Lantern_86: 6767232220030286468
+      (ASSET) OBSTACLES- Lantern_87: 3932986172037432870
+      (ASSET) OBSTACLES- Lantern_88: -7519557553251718017
+      (ASSET) OBSTACLES- Lantern_89: -3665426288581385161
+      (ASSET) OBSTACLES- Lantern_9: 8692626149246234487
+      (ASSET) OBSTACLES- Lantern_90: -2768952421764892078
+      (ASSET) OBSTACLES- Lantern_91: -2636165083746704556
+      (ASSET) OBSTACLES- Lantern_92: 5835166884760178014
+      (ASSET) OBSTACLES- Lantern_93: 622126553187573117
+      (ASSET) OBSTACLES- Lantern_94: 5886673854900389945
+      (ASSET) OBSTACLES- Lantern_95: -5161044367861239305
+      (ASSET) OBSTACLES- Lantern_96: 7341992642391183136
+      (ASSET) OBSTACLES- Lantern_97: -7128344692975311467
+      (ASSET) OBSTACLES- Lantern_98: -2795192719156182603
+      (ASSET) OBSTACLES- Lantern_99: 2188877242640931992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
