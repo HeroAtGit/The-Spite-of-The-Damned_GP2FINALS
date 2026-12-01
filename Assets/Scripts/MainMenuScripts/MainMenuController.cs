@@ -139,7 +139,7 @@ public class MainMenuController : MonoBehaviour
         currentTween.Join(StartPanel.DOShakeRotation(0.3f, strength: new Vector3(0f, 0f, 6f), vibrato: 30));
 
         currentTween.AppendCallback(() => StartGroup.interactable = true);
-        currentTween.AppendInterval(3f);
+        currentTween.AppendInterval(2f);
         currentTween.AppendCallback(() => StartGroup.interactable = false);
         currentTween.Append(BlackScreen.DOFade(1f, duration));
 
