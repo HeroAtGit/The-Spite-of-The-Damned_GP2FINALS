@@ -980,9 +980,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
   obstaclePrefabs:
-  - {fileID: 7153549111379953744, guid: 629e44ae0bd9d314f88f82b8d605f420, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
-  - {fileID: 7153549111379953744, guid: 629e44ae0bd9d314f88f82b8d605f420, type: 3}
+  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
+  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
+  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   obstacleSpawnTime: 4
   obstacleSpeed: 3
 --- !u!4 &185807566
@@ -1090,7 +1091,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.09243247, g: 0.024919897, b: 0.1509434, a: 1}
+  m_Color: {r: 0.051019046, g: 0.019579923, b: 0.0754717, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -8022,7 +8023,7 @@ MonoBehaviour:
   - 10/12
   - 11/12
   - 12/12
-  textSpeed: 0.07
+  textSpeed: 0.05
 --- !u!1 &1743005555
 GameObject:
   m_ObjectHideFlags: 0
@@ -8149,7 +8150,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.116428375, y: -0.008138359}
+  m_Offset: {x: -0.116428375, y: -0.15381438}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -8159,7 +8160,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 60.100586, y: 3.1320968}
+  m_Size: {x: 60.100586, y: 2.840745}
   m_EdgeRadius: 0
 --- !u!1 &1747186332
 GameObject:
