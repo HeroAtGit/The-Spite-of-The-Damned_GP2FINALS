@@ -6519,6 +6519,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   rb: {fileID: 1436455042}
+  capsuleCollider2D: {fileID: 0}
   jumpForce: 6.5
   groundLayer:
     serializedVersion: 2
@@ -8001,7 +8002,7 @@ MonoBehaviour:
   - Even the very courthouse you have once served now attempts to end your life and
     find a new replacement
   - Press SPACE to jump over obstacles and platforms
-  - 'Press CTRL to slide to go under obstacles '
+  - 'Press LShift to slide to go under obstacles '
   - You have 3 Hearts on the top left that will go down each time you take damage
   - Your skull on the top left is your mask holder
   - You can collect the Mask of Judgement or the Mask of Justice during each level.
