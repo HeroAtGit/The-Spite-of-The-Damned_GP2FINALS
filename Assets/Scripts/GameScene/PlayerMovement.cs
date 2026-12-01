@@ -3,6 +3,7 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D rb;
+    [SerializeField]private CapsuleCollider2D capsuleCollider2D;
     [SerializeField] private float jumpForce = 10f;
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private Transform feetPos;
@@ -16,6 +17,7 @@ public class PlayerMovement : MonoBehaviour
 
     private void Start()
     { 
+        capsuleCollider2D = GetComponent<CapsuleCollider2D>();
         animator = GetComponent<Animator>();
     }
 
@@ -55,12 +57,17 @@ public class PlayerMovement : MonoBehaviour
             jumpTimer = 0;
         }    
 // slide down test
-        if (Input.GetKeyDown(KeyCode.A))
+        if (isGrounded && Input.GetButtonDown("Crouch"))
         {
+            capsuleCollider2D.size = new Vector2(1f, 1.0f);
+
+            capsuleCollider2D.offset = new Vector2(-0.09617183f, -0.5f);
             animator.SetBool("Sliding", true);
         }
-        if (Input.GetKeyUp(KeyCode.A))
+        if (Input.GetButtonUp("Crouch"))
         {
+            capsuleCollider2D.size = new Vector2(1f, 2.0f);
+            capsuleCollider2D.offset = new Vector2(-0.09617183f, -0.0293859f);
             animator.SetBool("Sliding", false);
         }
     }
