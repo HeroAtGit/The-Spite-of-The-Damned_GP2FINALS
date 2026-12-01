@@ -656,7 +656,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 231756790}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.79625624
+  m_Size: 0.70728374
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -9908,10 +9908,12 @@ MonoBehaviour:
 
     <style="WikiBold">PROGRAMMERS</style>
 
-    Axcel
-    Aban
+    Kaitlyn
+    Sy
 
-    Yosh Pajarillo
+    Jamille Hada
+
+    Axcel Aban
 
 
     <style="WikiBold">BACKGROUND ARTIST</style>
@@ -9922,13 +9924,16 @@ MonoBehaviour:
 
     <style="WikiBold">UI/UX DESIGN</style>
 
-    Jamille Hada
-
-
-    <style="WikiBold">ART
-    DIRECTOR/ILLUSTRATOR</style>
-
     Jarvis Dela Cruz
+
+    Jamille
+    Hada
+
+
+    <style="WikiBold">ART DIRECTOR/ILLUSTRATOR</style>
+
+    Jarvis Dela
+    Cruz
 
     Jamille Hada
 
