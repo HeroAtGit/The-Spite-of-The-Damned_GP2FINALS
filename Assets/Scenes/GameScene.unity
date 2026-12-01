@@ -869,6 +869,9 @@ MonoBehaviour:
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 5067126256968734733, guid: f40c5281c6b65d244be7a2bc4c708138, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
+  - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
+  - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
+  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   obstacleSpawnTime: 4
   obstacleSpeed: 3
 --- !u!4 &185807566
@@ -1977,8 +1980,8 @@ MonoBehaviour:
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
-  - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
-  - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
+  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
+  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   obstacleSpawnTime: 4
@@ -3570,7 +3573,7 @@ Transform:
   m_GameObject: {fileID: 722235021}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.0189, y: -11.18, z: 0}
+  m_LocalPosition: {x: 0.0189, y: -12.34, z: 0}
   m_LocalScale: {x: 0.3, y: 0.21600002, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5644,13 +5647,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   rb: {fileID: 1436455042}
   capsuleCollider2D: {fileID: 0}
-  jumpForce: 6.5
+  jumpForce: 6.8
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
   feetPos: {fileID: 1646708363}
   groundDistance: 0.25
-  jumpTime: 0.4
+  jumpTime: 0.5
 --- !u!70 &1436455041
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -5793,7 +5796,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -7.7219267}
+  m_Offset: {x: 0, y: -8.908964}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -5803,7 +5806,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.5159999, y: 0.03870535}
+  m_Size: {x: 1.5159999, y: 0.025065422}
   m_EdgeRadius: 0
 --- !u!1 &1447264843
 GameObject:
