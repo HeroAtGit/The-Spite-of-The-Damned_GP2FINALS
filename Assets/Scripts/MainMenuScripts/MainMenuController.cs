@@ -150,10 +150,6 @@ public class MainMenuController : MonoBehaviour
     }
 
 
-
-
-
-
     public void OpenSettingsPanel()
     {
         isSettingsOpen = true;

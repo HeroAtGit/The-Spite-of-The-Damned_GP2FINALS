@@ -656,7 +656,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 231756790}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.70728374
+  m_Size: 0.6698633
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -9913,27 +9913,29 @@ MonoBehaviour:
 
     Jamille Hada
 
+    Jarvis Dela Cruz
+
     Axcel Aban
 
 
-    <style="WikiBold">BACKGROUND ARTIST</style>
+    <style="WikiBold">BACKGROUND
+    ARTIST</style>
 
-    Jarvis
-    Dela Cruz
+    Jarvis Dela Cruz
 
 
     <style="WikiBold">UI/UX DESIGN</style>
 
-    Jarvis Dela Cruz
+    Jarvis
+    Dela Cruz
 
-    Jamille
-    Hada
+    Jamille Hada
 
 
     <style="WikiBold">ART DIRECTOR/ILLUSTRATOR</style>
 
-    Jarvis Dela
-    Cruz
+    Jarvis
+    Dela Cruz
 
     Jamille Hada
 
