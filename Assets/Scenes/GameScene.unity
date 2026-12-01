@@ -5647,7 +5647,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   rb: {fileID: 1436455042}
   capsuleCollider2D: {fileID: 0}
-  jumpForce: 6.8
+  jumpForce: 6.7
   groundLayer:
     serializedVersion: 2
     m_Bits: 64
