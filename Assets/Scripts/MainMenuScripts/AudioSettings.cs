@@ -9,6 +9,7 @@ public class AudioSettings : MonoBehaviour
     [SerializeField] private Slider musicVolumeSlider;
     [SerializeField] private Slider sfxVolumeSlider;
 
+
     private void Start()
     {
         if (PlayerPrefs.HasKey("MasterVolume"))

@@ -2,9 +2,11 @@ using UnityEngine;
 
 public class AudioScript : MonoBehaviour
 {
+
+    [Header("Background Music")]
     [Header("Menu SFX")]
     [SerializeField] private AudioSource[] audioSFX;
-    
+
 
     public void PlayOpenPageSFX()
     {
