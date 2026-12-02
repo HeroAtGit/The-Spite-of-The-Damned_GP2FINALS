@@ -35,6 +35,8 @@ public class PauseMenuController : MonoBehaviour
     private bool isOpen;
     private bool settingsOpen;
 
+    public bool isPaused;
+
     private void Awake()
     {
         panel.position = closedTarget.position;
@@ -72,6 +74,7 @@ public class PauseMenuController : MonoBehaviour
     public void OpenPauseMenu()
     {
         isOpen = true;
+        isPaused = true;
 
         currentTween?.Kill();
 
@@ -143,7 +146,7 @@ public class PauseMenuController : MonoBehaviour
     public void ClosePauseMenu()
     {
         isOpen = false;
-
+        isPaused = false;
         currentTween?.Kill();
 
         menuGroup.interactable = false;

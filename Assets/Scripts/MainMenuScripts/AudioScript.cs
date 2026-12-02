@@ -31,4 +31,12 @@ public class AudioScript : MonoBehaviour
             audioSFX[2].Play();
         }
     }
+
+    public void PlayTypewriterSFX()
+    {
+        if (audioSFX != null)
+        {
+            audioSFX[3].Play();
+        }
+    }
 }
