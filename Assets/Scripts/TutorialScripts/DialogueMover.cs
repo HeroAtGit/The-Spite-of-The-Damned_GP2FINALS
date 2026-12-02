@@ -15,9 +15,14 @@ public class DialogueMover : MonoBehaviour
     private int lineIndex;
     private int countIndex;
 
-    private void Awake()
+    private void OnEnable()
     {
-        Time.timeScale = 0;
+        Time.timeScale = 0f;
+    }
+
+    private void OnDisable()
+    {
+        Time.timeScale = 1f;
     }
 
     private void Update()
@@ -61,7 +66,7 @@ public class DialogueMover : MonoBehaviour
         foreach(char c in lines[lineIndex].ToCharArray())
         {
             textComponent.text += c;
-            yield return new WaitForSeconds(textSpeed);
+            yield return new WaitForSecondsRealtime(textSpeed);
         }
     }
 
@@ -70,7 +75,7 @@ public class DialogueMover : MonoBehaviour
         foreach (char d in numberDialogue[countIndex].ToCharArray())
         {
             dialogueCount.text += d;
-            yield return new WaitForSeconds(textSpeed);
+            yield return new WaitForSecondsRealtime(textSpeed);
         }
     }
 
@@ -105,16 +110,6 @@ public class DialogueMover : MonoBehaviour
 
     public void PreviousLine()
     {
-        /*        if (lineIndex < lines.Length + 1)
-                {
-                    lineIndex--;
-                    textComponent.text = string.Empty;
-                    StartCoroutine(TypeLine());
-                }
-                else
-                {
-                    gameObject.SetActive(false);
-                }*/
         if (lineIndex > 0)
         {
             StopAllCoroutines();
@@ -139,6 +134,14 @@ public class DialogueMover : MonoBehaviour
         else
         {
             gameObject.SetActive(false);
+        }
+    }
+
+    public void DestroyTutorialBox(GameObject tutorialGuide)
+    {
+        if (tutorialGuide != null)
+        {
+            Destroy(tutorialGuide);
         }
     }
 }

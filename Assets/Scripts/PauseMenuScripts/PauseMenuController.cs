@@ -28,13 +28,15 @@ public class PauseMenuController : MonoBehaviour
     [Header("Audio")]
     [SerializeField] AudioScript audioScript;
 
+    [Header("Dependencies")]
+    [SerializeField] private DialogueMover dialogueMover;
+
     private Sequence currentTween;
     private bool isOpen;
     private bool settingsOpen;
 
     private void Awake()
     {
-        Time.timeScale = 1f;
         panel.position = closedTarget.position;
         overlay.alpha = 0f;
         overlay.blocksRaycasts = false;
@@ -158,8 +160,12 @@ public class PauseMenuController : MonoBehaviour
         {
             menuGroup.blocksRaycasts = false;
             overlay.blocksRaycasts = false;
-            Time.timeScale = 1f;
         });
+
+        if (dialogueMover == null || !dialogueMover.gameObject.activeInHierarchy)
+        {
+            Time.timeScale = 1f;
+        }
 
         currentTween.OnKill(() => currentTween = null);
     }
