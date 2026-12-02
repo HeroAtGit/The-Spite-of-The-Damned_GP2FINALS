@@ -15,10 +15,10 @@ public class DialogueMover : MonoBehaviour
     private int lineIndex;
     private int countIndex;
 
-/*    private void Awake()
+    private void Awake()
     {
         Time.timeScale = 0;
-    }*/
+    }
 
     private void Update()
     {

@@ -8871,7 +8871,7 @@ MonoBehaviour:
         m_CallState: 2
       - m_Target: {fileID: 1353134811}
         m_TargetAssemblyTypeName: AudioScript, Assembly-CSharp
-        m_MethodName: PlayOpenPageSFX
+        m_MethodName: PlayClickSFX
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
