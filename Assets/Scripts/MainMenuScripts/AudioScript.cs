@@ -4,9 +4,9 @@ public class AudioScript : MonoBehaviour
 {
 
     [Header("Background Music")]
+    [SerializeField] private AudioSource BGM;
     [Header("Menu SFX")]
     [SerializeField] private AudioSource[] audioSFX;
-
 
     public void PlayOpenPageSFX()
     {
