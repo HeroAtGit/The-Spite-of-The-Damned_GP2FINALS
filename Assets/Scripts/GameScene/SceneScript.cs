@@ -19,10 +19,6 @@ public class SceneScript : MonoBehaviour
     [SerializeField] private CanvasGroup DialogueBox;
     [SerializeField] private CanvasGroup StoryPanel;
 
-
-
-    // [SerializeField] private YourDialogueScript dialogueSystem; // Drag your dialogue script here
-
     private bool isCutsceneActive = true;
 
     private void Start()
@@ -55,7 +51,6 @@ public class SceneScript : MonoBehaviour
 
     private void Update()
     {
-        // Keeps Time.timeScale locked at 0f in case another script tries to reset it
         if (isCutsceneActive && Time.timeScale != 0f)
         {
             Time.timeScale = 0f;
@@ -101,13 +96,11 @@ public class SceneScript : MonoBehaviour
     }
 
 
-    private IEnumerator PlayCutscene()
+    private IEnumerator PlayCutscene() //NOT DONE!!
     {
-        // Fade out the black screen (SetUpdate(true) ignores Time.timeScale = 0f)
         yield return FadeScreen.DOFade(0f, 1f).SetUpdate(true).WaitForCompletion();
-        // Fade in the middle man scene
         yield return MiddleManScene.DOFade(1f, 1f).SetUpdate(true).WaitForCompletion();
-        // Wait for a moment before fading out the middle man scene
+     
 
 
     }
