@@ -1293,7 +1293,6 @@ MonoBehaviour:
   - {fileID: 5546385423973747084, guid: 12d397b069a701248b22bde99c1da1e7, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 5067126256968734733, guid: f40c5281c6b65d244be7a2bc4c708138, type: 3}
-  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
   - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
@@ -2743,10 +2742,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
   obstaclePrefabs:
-  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
-  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
-  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
-  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
@@ -7968,7 +7963,7 @@ MonoBehaviour:
   - {fileID: 1847287800}
   fullHeart: {fileID: 1111020740146326393, guid: 8872e3bbe5c326a4d88b41cc01a6c836, type: 3}
   emptyHeart: {fileID: -2417133179642885888, guid: ef14b7de889c501408853d22dee9dc27, type: 3}
-  Timer: 60
+  Timer: 20
 --- !u!61 &1436455045
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -294,7 +294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 255f84836bbed4e4b8555322e6da009d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingBGScript
-  scrollSpeed: 1.3
+  scrollSpeed: 1.4
 --- !u!61 &35915369
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -885,7 +885,7 @@ MonoBehaviour:
   - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   obstacleSpawnTime: 4
-  obstacleSpeed: 3
+  obstacleSpeed: 5
 --- !u!4 &185807566
 Transform:
   m_ObjectHideFlags: 0
@@ -2009,7 +2009,7 @@ MonoBehaviour:
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   obstacleSpawnTime: 4
-  obstacleSpeed: 3
+  obstacleSpeed: 5
 --- !u!4 &431341650
 Transform:
   m_ObjectHideFlags: 0
@@ -4158,7 +4158,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 255f84836bbed4e4b8555322e6da009d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingBGScript
-  scrollSpeed: 1
+  scrollSpeed: 1.1
 --- !u!114 &842519119
 MonoBehaviour:
   m_ObjectHideFlags: 0
