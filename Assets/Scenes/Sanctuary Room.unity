@@ -3561,6 +3561,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe4ac41ff04d8f94eac93cfb8fe38ef2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioScript
+  BGM: {fileID: 0}
   audioSFX:
   - {fileID: 1008218527}
   - {fileID: 618579730}
@@ -5535,6 +5536,8 @@ MonoBehaviour:
   duration: 0.4
   stagger: 0.08
   audioScript: {fileID: 0}
+  dialogueMover: {fileID: 0}
+  isPaused: 0
 --- !u!4 &1852274350
 Transform:
   m_ObjectHideFlags: 0
@@ -5899,8 +5902,8 @@ GameObject:
   - component: {fileID: 2132570544}
   - component: {fileID: 2132570543}
   - component: {fileID: 2132570542}
-  - component: {fileID: 2132570541}
   - component: {fileID: 2132570547}
+  - component: {fileID: 2132570548}
   m_Layer: 7
   m_Name: Pleyer
   m_TagString: Player
@@ -5908,28 +5911,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!95 &2132570541
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2132570540}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: b44c55db1f48e73458f14580a7e08560, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &2132570542
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6065,7 +6046,7 @@ SpriteRenderer:
   m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
-  m_Color: {r: 0.8518758, g: 0.58406013, b: 0.990566, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -6104,6 +6085,28 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HorizontalMovement
   speed: 3.5
+--- !u!95 &2132570548
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132570540}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: afc73c2c4017a4543a3b158c9e0f808a, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2145519741
 GameObject:
   m_ObjectHideFlags: 0
