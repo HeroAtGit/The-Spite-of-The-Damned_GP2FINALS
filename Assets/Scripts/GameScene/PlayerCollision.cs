@@ -3,32 +3,48 @@ using UnityEngine.UI;
 
 public class PlayerCollision : MonoBehaviour
 {
-    
+    #region inputs
+
     public Collider2D hitBox;
+    [SerializeField] public GameObject spn1;
+    [SerializeField] public GameObject spn2;
+    [SerializeField] public GameObject spn3;
+    [SerializeField] public GameObject spn4;
+    [SerializeField] public GameObject spn5;
+    [SerializeField] public GameObject sanctuarySpn;
     [SerializeField] public GameObject maskJustice;
     [SerializeField] public GameObject maskJudgement;
     [SerializeField] public GameObject shield;
-    public GameObject gameFinish;
-    public GameObject gameOver;
+    [SerializeField] public GameObject gameFinish;
+    [SerializeField] public GameObject gameOver;
     public Image[] hearts;
     public Sprite fullHeart;
     public Sprite emptyHeart;
     private Animator animator;
-    [SerializeField] float Timer = 60;
-    [SerializeField] float shieldTime = 8;
-    [SerializeField] float justiceTime = 5;
-    public int Health = 3;
+    [SerializeField] float gameTimer = 60;
+    [SerializeField] float shieldTime = 7;
+    [SerializeField] float justiceTime = 4;
+    [SerializeField] int Health = 3;
     private bool isTimerRunning = true;
     private bool isShieldsUp = true;
     private bool isJusticeUp = true;
 
+    #endregion
+
     void Start()
     {
+        isTimerRunning = true;
+        Time.timeScale = 1f;
         isShieldsUp = false;
         animator = GetComponent<Animator>();
         hitBox.enabled = true;
         gameOver.SetActive(false);
-        Time.timeScale = 1f;
+        spn1.SetActive(true);
+        spn2.SetActive(true);   
+        spn3.SetActive(true);   
+        spn4.SetActive(true);   
+        spn5.SetActive(true);   
+        sanctuarySpn.SetActive(false);   
     }
 
     void Update()
@@ -37,13 +53,27 @@ public class PlayerCollision : MonoBehaviour
         // Game Timer
         if (isTimerRunning == true)
         {
-            if (Timer > 0)
+            if (gameTimer > 0)
             {
-                Timer -= Time.deltaTime;
+                gameTimer -= Time.deltaTime;
             }
-            else
+            if (gameTimer < 8)
             {
-                Timer = 0;
+                spn1.SetActive(false);
+                spn2.SetActive(false);   
+                spn3.SetActive(false);   
+                spn4.SetActive(false);   
+                spn5.SetActive(false);   
+            }
+
+            if (gameTimer < 2)
+            { 
+                sanctuarySpn.SetActive(true);  
+            }
+
+            if (gameTimer < 0)
+            {
+                gameTimer = 0;
                 isTimerRunning = false;
                 gameFinish.SetActive(true);
                 Time.timeScale = 0f;
@@ -58,7 +88,10 @@ public class PlayerCollision : MonoBehaviour
                 hitBox.enabled = false;
                 shieldTime -= Time.deltaTime;
             }
-
+            if (shieldTime < 2)
+            {
+                animator.SetTrigger("ShieldFlicker");
+            }
             else
             {
                 hitBox.enabled = true;
@@ -68,6 +101,7 @@ public class PlayerCollision : MonoBehaviour
                 isShieldsUp = false;
             }
         }
+
         // Justice Mask
         if (isJusticeUp == true)
         {
@@ -111,6 +145,13 @@ public class PlayerCollision : MonoBehaviour
             animator.SetTrigger("Hurt");
             Health--;
         }
+
+         if(other.transform.tag == "InstaDeathObstacle")
+        {
+            animator.SetTrigger("Ded");
+            Health -= 9;
+        }
+
           if(other.transform.tag == "MaskJustice")
         {
             isJusticeUp = true;
@@ -126,24 +167,14 @@ public class PlayerCollision : MonoBehaviour
             Destroy(other.gameObject);
             shield.SetActive(true);
         }
+       
     }
-
-    /*private void OnCollisionDeath(Collision2D insta) 
-    {
-        if(insta.transform.tag == "InstaDeathObstacle")
-        {
-            animator.SetTrigger("Ded");
-            Health -= 9;
-        }
-    }*/
-
-    
 
     public void Hitbox_Enabled()
     {
         hitBox.enabled = true;
     }
-     public void Hitbox_Disabled()
+    public void Hitbox_Disabled()
     {
         hitBox.enabled = false;
     }
