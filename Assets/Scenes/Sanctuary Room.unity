@@ -5721,6 +5721,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1166103269}
+        m_TargetAssemblyTypeName: AudioScript, Assembly-CSharp
+        m_MethodName: PlayClickSFX
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1844095011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5962,7 +5974,7 @@ MonoBehaviour:
   - {fileID: 1850972640}
   duration: 0.4
   stagger: 0.08
-  audioScript: {fileID: 0}
+  audioScript: {fileID: 1166103269}
   dialogueMover: {fileID: 0}
   isPaused: 0
 --- !u!4 &1852274350

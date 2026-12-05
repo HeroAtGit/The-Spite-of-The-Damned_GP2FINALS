@@ -7437,34 +7437,45 @@ MonoBehaviour:
   textComponent: {fileID: 437406283}
   dialogueCount: {fileID: 509809100}
   lines:
-  - Welcome to the Tutorial!
-  - You are the Middleman the judge in Sheol, where the dead get sentenced by you.
-  - Now all the Shades you have 'wrongfully' sentenced seek vengeance upon you.
-  - Even the very courthouse you have once served now attempts to end your life and
-    find a new replacement.
-  - Press SPACE to jump over obstacles and platforms
-  - 'Press LShift to slide to go under obstacles '
-  - You have 3 Hearts on the top left that will go down each time you take damage
-  - Your skull on the top left is your mask holder. When you collect a Mask it is
-    automatically used
-  - You can collect the Mask of Judgement or the Mask of Justice within a level
-  - Mask of Judgement gives you temporary immunity. And the Mask of Justice restores
-    1 health
-  - Talk to me later in the sanctuary room. But for now...
-  - Run.
+  - 'You were once part of something great. '
+  - Something that held the weight of the world and yet meant nothing all at once.
+  - 'And now, your very purpose has been stripped off from you. '
+  - 'The Middle Man. The latest member of the jury.  The Virtue of Court. The Executioner
+    of All things Dead yet Living.  '
+  - "All gone now, because of one too many \u201Cmistakes\u201D.   The Shades, believing
+    you now ought to pay for your verdicts\u2014  "
+  - 'Your decisions have come to reap you off of your existence.  Your once stable
+    companions, the voices that weighed you down from your shoulders are nowhere
+    to be found.  '
+  - 'Justice, the voice of reason and law, whose weeps no longer dampen your shoulder.  
+    Judgement, the laughs at all things worthy and voices the accuse, no longer rings
+    at your ear.  '
+  - "They\u2019ve left you for all the same reason. Abandoned you like all else has
+    in the face of treason.  Yet, you know they will still come and aid you. Just
+    as the Shades condemn you. "
+  - "All that is left now is to run. Run like your life belongs to anywhere else
+    but Sheol.   To the gates that you\u2019ve never seen. To a world that you\u2019ve
+    never been.  "
+  - "To the gates that you\u2019ve never seen. To a world that you\u2019ve never
+    been.   In the belief that you are more than just the voice of Virtue.  "
+  - 'Perhaps, there is a world beyond life and death that belongs to nowhere else
+    but you.  To discover a truth beyond who you are outside of being the Middle
+    Man.  '
+  - 'All you have to do is escape. Reach towards the gates that promise nothing.  
+    Can you run to the light before the Shade follows?   '
   numberDialogue:
-  - 1/12
-  - 2/12
-  - 3/12
-  - 4/12
-  - 5/12
-  - 6/12
-  - 7/12
-  - 8/12
-  - 9/12
-  - 10/12
-  - 11/12
-  - 12/12
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
+  - ???
   textSpeed: 0.05
   typewriteSFX: {fileID: 2045438142}
   pauseMenu: {fileID: 1680819741}
