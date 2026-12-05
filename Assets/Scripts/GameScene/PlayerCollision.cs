@@ -5,6 +5,7 @@ public class PlayerCollision : MonoBehaviour
 {
     #region inputs
 
+    public Animator shieldAnim;
     public Collider2D hitBox;
     [SerializeField] public GameObject spn1;
     [SerializeField] public GameObject spn2;
@@ -25,9 +26,9 @@ public class PlayerCollision : MonoBehaviour
     [SerializeField] float shieldTime = 7;
     [SerializeField] float justiceTime = 4;
     [SerializeField] int Health = 3;
-    private bool isTimerRunning = true;
-    private bool isShieldsUp = true;
-    private bool isJusticeUp = true;
+    private bool isTimerRunning;
+    private bool isShieldsUp;
+    private bool isJusticeUp;
 
     #endregion
 
@@ -90,15 +91,15 @@ public class PlayerCollision : MonoBehaviour
             }
             if (shieldTime < 2)
             {
-                animator.SetTrigger("ShieldFlicker");
+                shieldAnim.SetTrigger("ShieldFlicker");
             }
-            else
+            if (shieldTime < 0)
             {
+                isShieldsUp = false;
                 hitBox.enabled = true;
                 maskJudgement.SetActive(false);
                 shield.SetActive(false);
                 shieldTime = 8;
-                isShieldsUp = false;
             }
         }
 
@@ -146,11 +147,11 @@ public class PlayerCollision : MonoBehaviour
             Health--;
         }
 
-         if(other.transform.tag == "InstaDeathObstacle")
+        /*if(other.transform.tag == "InstaDeathObstacle")
         {
             animator.SetTrigger("Ded");
             Health -= 9;
-        }
+        }*/
 
           if(other.transform.tag == "MaskJustice")
         {

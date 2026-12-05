@@ -61,7 +61,7 @@ public class PlayerMovement : MonoBehaviour
         {
             capsuleCollider2D.size = new Vector2(1f, 1.0f);
 
-            capsuleCollider2D.offset = new Vector2(-0.09617183f, -0.5f);
+            capsuleCollider2D.offset = new Vector2(-0.09617183f, -0.4f);
             animator.SetBool("Sliding", true);
         }
         if (Input.GetButtonUp("Crouch"))

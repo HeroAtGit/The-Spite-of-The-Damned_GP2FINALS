@@ -2992,37 +2992,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 175727503}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &619150057
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 619150058}
-  m_Layer: 7
-  m_Name: GFX
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &619150058
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 619150057}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1436455039}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -3529,7 +3498,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.116428375, y: -0.18164265}
+  m_Offset: {x: -0.116428375, y: -0.02774787}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -3539,7 +3508,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 60.100586, y: 2.7850883}
+  m_Size: {x: 60.100586, y: 3.0928779}
   m_EdgeRadius: 0
 --- !u!212 &722235023
 SpriteRenderer:
@@ -5770,13 +5739,12 @@ Transform:
   m_GameObject: {fileID: 1436455037}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.78, y: -3.304, z: 0}
+  m_LocalPosition: {x: -3.78, y: -3.15, z: 0}
   m_LocalScale: {x: 0.99293, y: 0.99293, z: 0.99293}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1733554207}
   - {fileID: 1646708363}
-  - {fileID: 619150058}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1436455040
@@ -5834,8 +5802,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.096171826, y: -0.0293859}
-  m_Size: {x: 1, y: 2}
+  m_Offset: {x: -0.096171826, y: -0.00942168}
+  m_Size: {x: 1.0000043, y: 1.9600714}
   m_Direction: 0
 --- !u!50 &1436455042
 Rigidbody2D:
@@ -5898,6 +5866,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc2a5c40c09a71e428cc17662f1ccbae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCollision
+  shieldAnim: {fileID: 1733554209}
   hitBox: {fileID: 1436455041}
   spn1: {fileID: 185807564}
   spn2: {fileID: 431341647}
@@ -5954,7 +5923,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.022701502, y: -8.934908}
+  m_Offset: {x: -0.022701502, y: -8.948753}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -5964,7 +5933,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.470597, y: 0.12235737}
+  m_Size: {x: 1.470597, y: 0.051398277}
   m_EdgeRadius: 0
 --- !u!1 &1447264843
 GameObject:
@@ -7453,6 +7422,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1733554207}
   - component: {fileID: 1733554208}
+  - component: {fileID: 1733554209}
   m_Layer: 7
   m_Name: Shield
   m_TagString: Untagged
@@ -7534,6 +7504,28 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!95 &1733554209
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1733554206}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 5ce56523a4c8c36429d65114640663a3, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1741884460
 GameObject:
   m_ObjectHideFlags: 0
@@ -7797,7 +7789,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.116428375, y: -0.17250401}
+  m_Offset: {x: -0.116428375, y: -0.10496837}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -7807,7 +7799,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 60.100586, y: 2.8033657}
+  m_Size: {x: 60.100586, y: 2.938437}
   m_EdgeRadius: 0
 --- !u!1 &1747186332
 GameObject:
