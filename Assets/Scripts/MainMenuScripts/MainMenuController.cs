@@ -348,7 +348,7 @@ public class MainMenuController : MonoBehaviour
 
         currentTween.OnComplete(() =>
         {
-            SceneManager.LoadScene("TutorialScene");
+            SceneManager.LoadScene("TutScene(updated)");
         });
         currentTween.OnKill(() => currentTween = null);
     }
