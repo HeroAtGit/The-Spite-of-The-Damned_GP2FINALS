@@ -218,4 +218,44 @@ public class PauseMenuController : MonoBehaviour
             buttonGroups[i].alpha = 0f;
         }
     }
+
+    public void GoToSanctuary()
+    {
+        currentTween?.Kill();
+        menuGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+
+        currentTween.Join(menuGroup.DOFade(0f, duration));
+
+        currentTween.Join(panel.DOScale(0f, duration));
+
+        currentTween.Join(overlay.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
+        {
+            Time.timeScale = 1f;
+            SceneManager.LoadScene("Sanctuary Room");
+        });
+    }
+    public void GoToLv2()
+    {
+        currentTween?.Kill();
+        menuGroup.interactable = false;
+
+        currentTween = DOTween.Sequence().SetUpdate(true);
+
+        currentTween.Join(menuGroup.DOFade(0f, duration));
+
+        currentTween.Join(panel.DOScale(0f, duration));
+
+        currentTween.Join(overlay.DOFade(1f, duration));
+
+        currentTween.OnComplete(() =>
+        {
+            Time.timeScale = 1f;
+            SceneManager.LoadScene("GameSceneLv2");
+        });
+        
+    }
 }
