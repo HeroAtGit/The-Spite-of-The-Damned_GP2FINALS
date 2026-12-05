@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class SpiritScript : MonoBehaviour
 {
@@ -7,9 +8,9 @@ public class SpiritScript : MonoBehaviour
     private void Update()
     {
         // Only interact if the player is standing in the trigger zone AND presses F
-        if (isPlayerNearby && Input.GetKeyDown(KeyCode.F))
+        if (isPlayerNearby == true)
         {
-            Debug.Log("You interacted with the spirit.");
+            SceneManager.LoadScene("GameSceneLv2");
         }
     }
 
@@ -18,14 +19,6 @@ public class SpiritScript : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             isPlayerNearby = true;
-        }
-    }
-
-    private void OnTriggerExit2D(Collider2D collision)
-    {
-        if (collision.CompareTag("Player"))
-        {
-            isPlayerNearby = false;
         }
     }
 }

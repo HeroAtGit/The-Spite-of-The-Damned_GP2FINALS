@@ -294,7 +294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 255f84836bbed4e4b8555322e6da009d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingBGScript
-  scrollSpeed: 1.4
+  scrollSpeed: 1.6
 --- !u!61 &35915369
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -880,12 +880,11 @@ MonoBehaviour:
   - {fileID: 5546385423973747084, guid: 12d397b069a701248b22bde99c1da1e7, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 5067126256968734733, guid: f40c5281c6b65d244be7a2bc4c708138, type: 3}
-  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
   - {fileID: 5469696310922643580, guid: 94b30296743232448b269088b2bd0c47, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
-  obstacleSpawnTime: 4
-  obstacleSpeed: 5
+  obstacleSpawnTime: 3.5
+  obstacleSpeed: 6.5
 --- !u!4 &185807566
 Transform:
   m_ObjectHideFlags: 0
@@ -985,7 +984,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The Courthouse
+  m_text: The Courthouse (again)
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9ad03c2513a5706419fd0663209e1abd, type: 2}
   m_sharedMaterial: {fileID: -5408561956875793367, guid: 9ad03c2513a5706419fd0663209e1abd, type: 2}
@@ -1253,7 +1252,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &250652302
 Transform:
   m_ObjectHideFlags: 0
@@ -1296,7 +1295,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 255f84836bbed4e4b8555322e6da009d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingBGScript
-  scrollSpeed: 3
+  scrollSpeed: 6.5
 --- !u!61 &250652305
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2005,11 +2004,10 @@ MonoBehaviour:
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
-  - {fileID: 8415308404722032031, guid: f04da6567731a274fbb01fab70caf8b2, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
-  obstacleSpawnTime: 4
-  obstacleSpeed: 5
+  obstacleSpawnTime: 3.5
+  obstacleSpeed: 6.5
 --- !u!4 &431341650
 Transform:
   m_ObjectHideFlags: 0
@@ -4127,7 +4125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 255f84836bbed4e4b8555322e6da009d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovingBGScript
-  scrollSpeed: 1.1
+  scrollSpeed: 1.3
 --- !u!114 &842519119
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5885,8 +5883,8 @@ MonoBehaviour:
   - {fileID: 1457850658}
   fullHeart: {fileID: 1111020740146326393, guid: 8872e3bbe5c326a4d88b41cc01a6c836, type: 3}
   emptyHeart: {fileID: -2417133179642885888, guid: ef14b7de889c501408853d22dee9dc27, type: 3}
-  gameTimer: 30
-  shieldTime: 8
+  gameTimer: 55
+  shieldTime: 7.5
   justiceTime: 4
   Health: 3
 --- !u!61 &1436455045
@@ -8252,7 +8250,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleSpawner
   objPrefab: {fileID: 4748793784336166543, guid: e6f17cfe65f0e634c9908714c1d40c1b, type: 3}
-  obstacleSpeed: 5
+  obstacleSpeed: 6.5
 --- !u!1 &1847092950
 GameObject:
   m_ObjectHideFlags: 0
@@ -8591,10 +8589,9 @@ MonoBehaviour:
   obstaclePrefabs:
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 2650299684309510400, guid: 440d0a76d95de644582a18cd9b96c5b4, type: 3}
-  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 2650299684309510400, guid: 440d0a76d95de644582a18cd9b96c5b4, type: 3}
-  obstacleSpawnTime: 5
-  obstacleSpeed: 5
+  obstacleSpawnTime: 6
+  obstacleSpeed: 6.5
 --- !u!1 &1905266271
 GameObject:
   m_ObjectHideFlags: 0
@@ -9227,12 +9224,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObstacleSpawner
   obstaclePrefabs:
-  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 6433377590567413644, guid: d1fd6232f19401e41a555a349b21e380, type: 3}
   - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
   - {fileID: 6209093150051418991, guid: a8c93f3fb9fc4cb45be21279aa22ad10, type: 3}
-  obstacleSpawnTime: 9
-  obstacleSpeed: 5
+  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
+  - {fileID: 6433377590567413644, guid: d1fd6232f19401e41a555a349b21e380, type: 3}
+  - {fileID: 7353441036779669683, guid: c8bfdc52f49ad4b408d4cd3aca424593, type: 3}
+  obstacleSpawnTime: 7.5
+  obstacleSpeed: 6.5
 --- !u!1 &2056982652
 GameObject:
   m_ObjectHideFlags: 0
